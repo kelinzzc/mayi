@@ -1,0 +1,4023 @@
+{
+ "mats": [
+  {
+   "code": "010",
+   "name": "礼品箱",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "个",
+   "unitCode": "008"
+  },
+  {
+   "code": "001",
+   "name": "白膜",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "袋",
+   "unitCode": "005"
+  },
+  {
+   "code": "002",
+   "name": "蓝膜",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "袋",
+   "unitCode": "005"
+  },
+  {
+   "code": "003",
+   "name": "箱套",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "只",
+   "unitCode": "007"
+  },
+  {
+   "code": "004",
+   "name": "白真空袋",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "个",
+   "unitCode": "008"
+  },
+  {
+   "code": "005",
+   "name": "花真空袋",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "个",
+   "unitCode": "008"
+  },
+  {
+   "code": "006",
+   "name": "白热缩袋",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "个",
+   "unitCode": "008"
+  },
+  {
+   "code": "007",
+   "name": "花热缩袋",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "个",
+   "unitCode": "008"
+  },
+  {
+   "code": "008",
+   "name": "纸箱",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "个",
+   "unitCode": "008"
+  },
+  {
+   "code": "009",
+   "name": "打包袋",
+   "classCode": "003",
+   "className": "包材",
+   "category": "MAKE_BUY",
+   "unitName": "袋",
+   "unitCode": "005"
+  },
+  {
+   "code": "080",
+   "name": "精品一号",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "062",
+   "name": "牛肋条",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "079",
+   "name": "吊龙",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "078",
+   "name": "战斧牛排",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "077",
+   "name": "美肥",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "076",
+   "name": "美式肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "075",
+   "name": "雪花肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "074",
+   "name": "后段肋排",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "073",
+   "name": "前段肋排",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "072",
+   "name": "带骨外脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "071",
+   "name": "牛腩块",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "070",
+   "name": "牛前",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "069",
+   "name": "胶原肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "068",
+   "name": "棒骨筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "067",
+   "name": "胸口油",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "066",
+   "name": "牛心",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "065",
+   "name": "眼肉芯",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "064",
+   "name": "二号单层油面",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "063",
+   "name": "鲜后部肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "061",
+   "name": "A腹肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "091",
+   "name": "狗食",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "100",
+   "name": "公牛皮",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "卷",
+   "unitCode": "006"
+  },
+  {
+   "code": "099",
+   "name": "牛骨头",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "098",
+   "name": "黑白花皮",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "卷",
+   "unitCode": "006"
+  },
+  {
+   "code": "097",
+   "name": "胆汁",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "096",
+   "name": "牛油",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "095",
+   "name": "牛耳朵",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "094",
+   "name": "带毛小牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "盒",
+   "unitCode": "004"
+  },
+  {
+   "code": "093",
+   "name": "无毛小牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "盒",
+   "unitCode": "004"
+  },
+  {
+   "code": "092",
+   "name": "小货",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "081",
+   "name": "脖骨",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "090",
+   "name": "奶渣",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "089",
+   "name": "牛货",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "088",
+   "name": "三肋光排",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "087",
+   "name": "相间一号",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "086",
+   "name": "三筋肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "085",
+   "name": "肋条根",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "084",
+   "name": "安格斯黑牛后胸",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "083",
+   "name": "带肉肋排",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "082",
+   "name": "凤凰翅",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "023",
+   "name": "S里脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "035",
+   "name": "B带骨腹肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "034",
+   "name": "A带骨腹肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "033",
+   "name": "金钱展",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "032",
+   "name": "小黄瓜条",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "031",
+   "name": "大黄瓜条",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "030",
+   "name": "霖肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "029",
+   "name": "米龙",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "028",
+   "name": "三号肥牛B",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "027",
+   "name": "三号肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "026",
+   "name": "二号肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "025",
+   "name": "一号肥牛",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "024",
+   "name": "A里脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "036",
+   "name": "牛宝",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "022",
+   "name": "B外脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "021",
+   "name": "A外脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "020",
+   "name": "S外脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "019",
+   "name": "B眼肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "018",
+   "name": "A眼肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "017",
+   "name": "B上脑",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "016",
+   "name": "A上脑",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "015",
+   "name": "辣椒条",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "014",
+   "name": "板腱",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "013",
+   "name": "外购油芯",
+   "classCode": "002",
+   "className": "原料",
+   "category": "MAKE_BUY",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "012",
+   "name": "外购油面",
+   "classCode": "002",
+   "className": "原料",
+   "category": "MAKE_BUY",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "048",
+   "name": "板筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "060",
+   "name": "牛肋排",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "059",
+   "name": "F外脊",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "058",
+   "name": "烩扒筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "057",
+   "name": "腱子",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "056",
+   "name": "牛尾",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "055",
+   "name": "牛舌",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "054",
+   "name": "腰子",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "053",
+   "name": "三角肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "052",
+   "name": "臀尾",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "051",
+   "name": "脊髓",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "050",
+   "name": "罗肌肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "049",
+   "name": "二号筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "011",
+   "name": "活牛",
+   "classCode": "002",
+   "className": "原料",
+   "category": "MAKE_BUY",
+   "unitName": "盒",
+   "unitCode": "004"
+  },
+  {
+   "code": "047",
+   "name": "腹肉条",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "046",
+   "name": "牛肉块",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "045",
+   "name": "牛腩皮",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "044",
+   "name": "窝骨筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "043",
+   "name": "西冷筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "042",
+   "name": "肉筋",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "041",
+   "name": "筋头",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "040",
+   "name": "碎肉",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "039",
+   "name": "T骨扒",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "038",
+   "name": "牛腩",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  },
+  {
+   "code": "037",
+   "name": "牛鞭",
+   "classCode": "001",
+   "className": "成品",
+   "category": "OWN_MANUFACTURE",
+   "unitName": "千克",
+   "unitCode": "003"
+  }
+ ],
+ "bom": [
+  {
+   "id": "2127957350080090113",
+   "code": "014",
+   "name": "板腱",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957350340136961",
+   "code": "015",
+   "name": "辣椒条",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957350600183810",
+   "code": "016",
+   "name": "A上脑",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957350843453441",
+   "code": "017",
+   "name": "B上脑",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957351095111681",
+   "code": "018",
+   "name": "A眼肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957351342575617",
+   "code": "019",
+   "name": "B眼肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957351590039553",
+   "code": "020",
+   "name": "S外脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957351841697794",
+   "code": "021",
+   "name": "A外脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957352084967425",
+   "code": "022",
+   "name": "B外脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957352332431362",
+   "code": "023",
+   "name": "S里脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957352605061122",
+   "code": "024",
+   "name": "A里脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957352873496578",
+   "code": "025",
+   "name": "一号肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957353188069377",
+   "code": "026",
+   "name": "二号肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957353494253570",
+   "code": "027",
+   "name": "三号肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957353800437761",
+   "code": "028",
+   "name": "三号肥牛B",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957354098233345",
+   "code": "029",
+   "name": "米龙",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957354354085889",
+   "code": "030",
+   "name": "霖肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957354597355521",
+   "code": "031",
+   "name": "大黄瓜条",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957354849013761",
+   "code": "032",
+   "name": "小黄瓜条",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957355092283394",
+   "code": "033",
+   "name": "金钱展",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957355335553025",
+   "code": "034",
+   "name": "A带骨腹肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957355591405569",
+   "code": "035",
+   "name": "B带骨腹肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957355838869505",
+   "code": "036",
+   "name": "牛宝",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957356094722049",
+   "code": "037",
+   "name": "牛鞭",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957356350574594",
+   "code": "038",
+   "name": "牛腩",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957356614815745",
+   "code": "039",
+   "name": "T骨扒",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957356866473986",
+   "code": "040",
+   "name": "碎肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957357113937921",
+   "code": "041",
+   "name": "筋头",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957357357207553",
+   "code": "042",
+   "name": "肉筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957357608865794",
+   "code": "043",
+   "name": "西冷筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957357860524033",
+   "code": "044",
+   "name": "窝骨筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957358107987970",
+   "code": "045",
+   "name": "牛腩皮",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957358359646210",
+   "code": "046",
+   "name": "牛肉块",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957358598721537",
+   "code": "047",
+   "name": "腹肉条",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957358841991169",
+   "code": "048",
+   "name": "板筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957359085260802",
+   "code": "049",
+   "name": "二号筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957359341113345",
+   "code": "050",
+   "name": "罗肌肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957359584382977",
+   "code": "051",
+   "name": "脊髓",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957359827652609",
+   "code": "052",
+   "name": "臀尾",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957360066727938",
+   "code": "053",
+   "name": "三角肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957360314191873",
+   "code": "054",
+   "name": "腰子",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957360557461506",
+   "code": "055",
+   "name": "牛舌",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957360800731138",
+   "code": "056",
+   "name": "牛尾",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957361044000770",
+   "code": "057",
+   "name": "腱子",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957361287270402",
+   "code": "058",
+   "name": "烩扒筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957361530540034",
+   "code": "059",
+   "name": "F外脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957361769615361",
+   "code": "060",
+   "name": "牛肋排",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957362025467905",
+   "code": "061",
+   "name": "A腹肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957362277126146",
+   "code": "062",
+   "name": "牛肋条",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957362520395778",
+   "code": "063",
+   "name": "鲜后部肉",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957362763665410",
+   "code": "064",
+   "name": "二号单层油面",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957363006935041",
+   "code": "065",
+   "name": "眼肉芯",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957363271176193",
+   "code": "066",
+   "name": "牛心",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957363522834433",
+   "code": "067",
+   "name": "胸口油",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957363833212930",
+   "code": "068",
+   "name": "棒骨筋",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957364105842689",
+   "code": "069",
+   "name": "胶原肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957364407832577",
+   "code": "070",
+   "name": "牛前",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957364655296513",
+   "code": "071",
+   "name": "牛腩块",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957364898566145",
+   "code": "072",
+   "name": "带骨外脊",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957365141835778",
+   "code": "073",
+   "name": "前段肋排",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957365389299713",
+   "code": "074",
+   "name": "后段肋排",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957365640957953",
+   "code": "075",
+   "name": "雪花肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957365938753538",
+   "code": "076",
+   "name": "美式肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957366236549121",
+   "code": "077",
+   "name": "美肥",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957366534344706",
+   "code": "078",
+   "name": "战斧牛排",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957366777614337",
+   "code": "079",
+   "name": "吊龙",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957367025078274",
+   "code": "080",
+   "name": "精品一号",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957367327068162",
+   "code": "081",
+   "name": "脖骨",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957367574532098",
+   "code": "082",
+   "name": "凤凰翅",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957367821996033",
+   "code": "083",
+   "name": "带肉肋排",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957368069459969",
+   "code": "084",
+   "name": "安格斯黑牛后胸",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957368325312513",
+   "code": "085",
+   "name": "肋条根",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957368568582145",
+   "code": "086",
+   "name": "三筋肥牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957368862183425",
+   "code": "087",
+   "name": "相间一号",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "012",
+     "name": "外购油面",
+     "unit": "002",
+     "type": "002"
+    },
+    {
+     "code": "005",
+     "name": "花真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "010",
+     "name": "礼品箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957369172561921",
+   "code": "088",
+   "name": "三肋光排",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "004",
+     "name": "白真空袋",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957369420025857",
+   "code": "089",
+   "name": "牛货",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957369612963842",
+   "code": "090",
+   "name": "奶渣",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957369805901826",
+   "code": "091",
+   "name": "狗食",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957370015617025",
+   "code": "092",
+   "name": "小货",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957370216943618",
+   "code": "093",
+   "name": "无毛小牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957370422464514",
+   "code": "094",
+   "name": "带毛小牛",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957370623791106",
+   "code": "095",
+   "name": "牛耳朵",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957370820923393",
+   "code": "096",
+   "name": "牛油",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957371030638593",
+   "code": "097",
+   "name": "胆汁",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957371227770881",
+   "code": "098",
+   "name": "黑白花皮",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "009",
+     "name": "打包带",
+     "unit": "006",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957371424903170",
+   "code": "099",
+   "name": "牛骨头",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    },
+    {
+     "code": "001",
+     "name": "白膜",
+     "unit": "006",
+     "type": "003"
+    }
+   ]
+  },
+  {
+   "id": "2127957371617841153",
+   "code": "100",
+   "name": "公牛皮",
+   "version": "1.0",
+   "status": "0",
+   "children": [
+    {
+     "code": "011",
+     "name": "活牛",
+     "unit": "001",
+     "type": "002"
+    },
+    {
+     "code": "009",
+     "name": "打包带",
+     "unit": "006",
+     "type": "003"
+    },
+    {
+     "code": "008",
+     "name": "纸箱",
+     "unit": "008",
+     "type": "003"
+    }
+   ]
+  }
+ ],
+ "hier_WAREHOUSE": [],
+ "hier_AREA": [],
+ "hier_LOCATION": [],
+ "processes": [
+  {
+   "code": "001",
+   "name": "活畜接收检验",
+   "type": "生产工序",
+   "factoryCode": "002"
+  },
+  {
+   "code": "002",
+   "name": "屠宰",
+   "type": "生产工序",
+   "factoryCode": "002"
+  },
+  {
+   "code": "003",
+   "name": "排酸冷却",
+   "type": "生产工序",
+   "factoryCode": "002"
+  },
+  {
+   "code": "004",
+   "name": "分割修整",
+   "type": "生产工序",
+   "factoryCode": "002"
+  },
+  {
+   "code": "005",
+   "name": "调理成型",
+   "type": "生产工序",
+   "factoryCode": "002"
+  }
+ ],
+ "customers": [
+  {
+   "code": "013",
+   "name": "北京超市发连锁股份有限公司"
+  },
+  {
+   "code": "024",
+   "name": "廊坊市明珠商业企业集团有限公司"
+  },
+  {
+   "code": "023",
+   "name": "北京金丰餐饮有限公司"
+  },
+  {
+   "code": "022",
+   "name": "北京健力源餐饮管理有限公司"
+  },
+  {
+   "code": "021",
+   "name": "北京华天饮食控股集团有限公司"
+  },
+  {
+   "code": "020",
+   "name": "北京月盛斋清真食品有限公司"
+  },
+  {
+   "code": "019",
+   "name": "北京新发地农产品批发市场"
+  },
+  {
+   "code": "018",
+   "name": "天津食品集团有限公司"
+  },
+  {
+   "code": "017",
+   "name": "河北福成五丰食品股份有限公司"
+  },
+  {
+   "code": "016",
+   "name": "北京顺鑫农业股份有限公司鹏程食品分公司"
+  },
+  {
+   "code": "015",
+   "name": "北京二商肉类食品集团有限公司"
+  },
+  {
+   "code": "014",
+   "name": "盒马鲜生（北京）"
+  },
+  {
+   "code": "012",
+   "name": "华润万家超市（北京）"
+  },
+  {
+   "code": "011",
+   "name": "永辉超市股份有限公司"
+  },
+  {
+   "code": "010",
+   "name": "北京京客隆商业集团股份有限公司"
+  },
+  {
+   "code": "009",
+   "name": "物美科技集团有限公司"
+  },
+  {
+   "code": "008",
+   "name": "德庄火锅（北京）"
+  },
+  {
+   "code": "007",
+   "name": "捞王锅物料理（北京）"
+  },
+  {
+   "code": "006",
+   "name": "大龙燚火锅（北京）"
+  },
+  {
+   "code": "005",
+   "name": "巴奴毛肚火锅（北京）"
+  },
+  {
+   "code": "004",
+   "name": "小肥羊（北京）"
+  },
+  {
+   "code": "001",
+   "name": "海底捞火锅（北京）"
+  },
+  {
+   "code": "003",
+   "name": "北京东来顺集团有限责任公司"
+  },
+  {
+   "code": "002",
+   "name": "呷哺呷哺餐饮管理（天津）有限公司"
+  }
+ ],
+ "suppliers": [
+  {
+   "code": "012",
+   "name": "河北森苑牧业有限责任公司"
+  },
+  {
+   "code": "022",
+   "name": "郭海峰（肉羊养殖户）"
+  },
+  {
+   "code": "021",
+   "name": "马文忠（肉羊养殖户）"
+  },
+  {
+   "code": "020",
+   "name": "孙建军（肉羊养殖户）"
+  },
+  {
+   "code": "019",
+   "name": "杨国栋（肉羊养殖户）"
+  },
+  {
+   "code": "018",
+   "name": "陈立军（肉羊养殖户）"
+  },
+  {
+   "code": "017",
+   "name": "赵春生（肉牛养殖户）"
+  },
+  {
+   "code": "016",
+   "name": "刘永刚（肉牛养殖户）"
+  },
+  {
+   "code": "015",
+   "name": "王志强（肉牛养殖户）"
+  },
+  {
+   "code": "014",
+   "name": "李海涛（肉牛养殖户）"
+  },
+  {
+   "code": "013",
+   "name": "张建国（肉牛养殖户）"
+  },
+  {
+   "code": "001",
+   "name": "承德犇牛畜禽养殖有限公司"
+  },
+  {
+   "code": "011",
+   "name": "河北唯尊养殖有限公司"
+  },
+  {
+   "code": "010",
+   "name": "曲阳铭豪生态养殖园区有限公司"
+  },
+  {
+   "code": "009",
+   "name": "内蒙古额尔敦羊业股份有限公司"
+  },
+  {
+   "code": "008",
+   "name": "内蒙古皓腾牧业科技股份有限公司"
+  },
+  {
+   "code": "007",
+   "name": "锡林郭勒盟羊羊牧业股份有限公司"
+  },
+  {
+   "code": "006",
+   "name": "内蒙古科尔沁牛业股份有限公司"
+  },
+  {
+   "code": "005",
+   "name": "河北波波牧业有限公司"
+  },
+  {
+   "code": "004",
+   "name": "保定市金谷牧业有限公司"
+  },
+  {
+   "code": "003",
+   "name": "唐山市丰南区广兴牧业有限公司"
+  },
+  {
+   "code": "002",
+   "name": "玉田县国牛牧业有限公司"
+  }
+ ],
+ "qc": {
+  "scheme": {
+   "st": 404,
+   "rows": []
+  },
+  "project": {
+   "st": 404,
+   "rows": []
+  },
+  "completed": {
+   "st": 200,
+   "total": 0,
+   "rows": []
+  },
+  "defect": {
+   "st": 404,
+   "rows": []
+  },
+  "rework": {
+   "st": 404,
+   "rows": []
+  }
+ }
+}

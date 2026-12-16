@@ -1,0 +1,907 @@
+{
+ "paths": {
+  "/storage/stockTakeOrderDetail": {
+   "put": {
+    "summary": "修改盘点单明细",
+    "bodyRef": "#/components/schemas/StockTakeOrderDetailBo",
+    "params": []
+   },
+   "post": {
+    "summary": "新增盘点单明细",
+    "bodyRef": "#/components/schemas/StockTakeOrderDetailBo",
+    "params": []
+   }
+  },
+  "/storage/allocateOrderDetail": {
+   "put": {
+    "summary": "修改调拨单明细",
+    "bodyRef": "#/components/schemas/AllocateOrderDetailBo",
+    "params": []
+   },
+   "post": {
+    "summary": "新增调拨单明细",
+    "bodyRef": "#/components/schemas/AllocateOrderDetailBo",
+    "params": []
+   }
+  },
+  "/prod/stockPendingOrder": {
+   "put": {
+    "summary": "修改待入库工单",
+    "bodyRef": "#/components/schemas/StockPendingOrderBo",
+    "params": []
+   },
+   "post": {
+    "summary": "新增待入库工单",
+    "bodyRef": "#/components/schemas/StockPendingOrderBo",
+    "params": []
+   }
+  },
+  "/error/errorOrder": {
+   "put": {
+    "summary": "修改异常工单",
+    "bodyRef": "#/components/schemas/ErrorOrderBo",
+    "params": []
+   },
+   "post": {
+    "summary": "新增异常工单",
+    "bodyRef": "#/components/schemas/ErrorOrderBo",
+    "params": []
+   }
+  },
+  "/error/errorOrder/receive/{id}": {
+   "put": {
+    "summary": "接收异常工单",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/error/errorOrder/process": {
+   "put": {
+    "summary": "处理异常工单",
+    "bodyRef": "#/components/schemas/ErrorOrderBo",
+    "params": []
+   }
+  },
+  "/storage/stockTakeOrderDetail/export": {
+   "post": {
+    "summary": "导出盘点单明细列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrderDetail/batchUpdate": {
+   "post": {
+    "summary": "批量修改盘点单明细",
+    "bodyRef": "array<StockTakeOrderDetail>",
+    "params": []
+   }
+  },
+  "/storage/stockTakeOrder/updateStockTakeOrder": {
+   "post": {
+    "summary": "修改盘点单",
+    "bodyRef": "#/components/schemas/StockTakeOrder",
+    "params": []
+   }
+  },
+  "/storage/stockTakeOrder/stockTakeOrderFinish": {
+   "post": {
+    "summary": "盘点完成",
+    "bodyRef": "#/components/schemas/StockTakeOrder",
+    "params": []
+   }
+  },
+  "/storage/stockTakeOrder/selectStockTakeStatusTotal": {
+   "post": {
+    "summary": "盘点单状态查询",
+    "bodyRef": "#/components/schemas/StockTakeOrder",
+    "params": []
+   }
+  },
+  "/storage/stockTakeOrder/export": {
+   "post": {
+    "summary": "导出盘点单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrder/addStockTakeOrder": {
+   "post": {
+    "summary": "新增盘点单",
+    "bodyRef": "#/components/schemas/StockTakeOrder",
+    "params": []
+   }
+  },
+  "/storage/allocateOrderDetail/export": {
+   "post": {
+    "summary": "导出调拨单明细列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrder/updateAllocateOrder": {
+   "post": {
+    "summary": "修改调拨单",
+    "bodyRef": "#/components/schemas/AllocateOrder",
+    "params": []
+   }
+  },
+  "/storage/allocateOrder/quickInbound": {
+   "post": {
+    "summary": "移动端快速入库",
+    "bodyRef": "#/components/schemas/AllocateOrder",
+    "params": []
+   }
+  },
+  "/storage/allocateOrder/outboundAllocateStorage": {
+   "post": {
+    "summary": "调拨单出库",
+    "bodyRef": "#/components/schemas/AllocateOrderDetail",
+    "params": []
+   }
+  },
+  "/storage/allocateOrder/oneClickAllocate": {
+   "post": {
+    "summary": "一键出库",
+    "bodyRef": "#/components/schemas/AllocateOrder",
+    "params": []
+   }
+  },
+  "/storage/allocateOrder/inboundAllocateStorage": {
+   "post": {
+    "summary": "调拨单入库",
+    "bodyRef": "#/components/schemas/AllocateOrder",
+    "params": []
+   }
+  },
+  "/storage/allocateOrder/export": {
+   "post": {
+    "summary": "导出调拨单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrder/addAllocateOrder": {
+   "post": {
+    "summary": "新增调拨单",
+    "bodyRef": "#/components/schemas/AllocateOrder",
+    "params": []
+   }
+  },
+  "/prod/stockPendingOrder/pushDown": {
+   "post": {
+    "summary": "下推：将待入库工单生成生产入库单（按工单拆单）",
+    "bodyRef": "#/components/schemas/StockPendingPushDownDTO",
+    "params": []
+   }
+  },
+  "/prod/stockPendingOrder/pendingOrderInbound": {
+   "post": {
+    "summary": "生产执行-入库",
+    "bodyRef": "#/components/schemas/StockPendingOrder",
+    "params": []
+   }
+  },
+  "/prod/stockPendingOrder/pendingOrderInboundBatch": {
+   "post": {
+    "summary": "生产执行-批量入库",
+    "bodyRef": "array<StockPendingOrder>",
+    "params": []
+   }
+  },
+  "/prod/stockPendingOrder/export": {
+   "post": {
+    "summary": "导出待入库工单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/prod/execute/execution/reportError": {
+   "post": {
+    "summary": "异常上报（生产执行页-异常呼叫）",
+    "bodyRef": "#/components/schemas/ReportErrorFromExecutionBo",
+    "params": []
+   }
+  },
+  "/error/errorOrder/export": {
+   "post": {
+    "summary": "导出异常工单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrderDetail/{id}": {
+   "get": {
+    "summary": "获取盘点单明细详细信息",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrderDetail/list": {
+   "get": {
+    "summary": "查询盘点单明细列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "stockTakeOrderDetail",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "pageQuery",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrder/{id}": {
+   "get": {
+    "summary": "获取盘点单详细信息",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrder/list": {
+   "get": {
+    "summary": "查询盘点单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "stockTakeOrder",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "pageQuery",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrderDetail/{id}": {
+   "get": {
+    "summary": "获取调拨单明细详细信息",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrderDetail/list": {
+   "get": {
+    "summary": "查询调拨单明细列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "allocateOrderDetail",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "pageQuery",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrder/{id}": {
+   "get": {
+    "summary": "获取调拨单详细信息",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrder/list": {
+   "get": {
+    "summary": "查询调拨单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "allocateOrder",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "pageQuery",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/prod/stockPendingOrder/{id}": {
+   "get": {
+    "summary": "获取待入库工单详细信息",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/prod/stockPendingOrder/stats": {
+   "get": {
+    "summary": "状态统计（与列表查询条件联动）",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/prod/stockPendingOrder/list": {
+   "get": {
+    "summary": "查询待入库工单列表",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "pageQuery",
+      "in": "query",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/prod/execute/execution/errorTypes": {
+   "get": {
+    "summary": "查询启用的异常类型（供执行页异常上报下拉使用）",
+    "bodyRef": null,
+    "params": []
+   }
+  },
+  "/error/errorOrder/{id}": {
+   "get": {
+    "summary": "获取异常工单详细信息",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "id",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/error/errorOrder/list": {
+   "get": {
+    "summary": "查询异常工单列表\n ",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "pageQuery",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "onlySelf",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "pendingDetail",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "reporterTimeBegin",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "reporterTimeEnd",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "planStartTimeBegin",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "planStartTimeEnd",
+      "in": "query",
+      "required": false
+     }
+    ]
+   }
+  },
+  "/error/errorOrder/analysis/overview": {
+   "get": {
+    "summary": "异常统计分析看板概览",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "bo",
+      "in": "query",
+      "required": true
+     },
+     {
+      "name": "reporterTimeBegin",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "reporterTimeEnd",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "planStartTimeBegin",
+      "in": "query",
+      "required": false
+     },
+     {
+      "name": "planStartTimeEnd",
+      "in": "query",
+      "required": false
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrderDetail/{ids}": {
+   "delete": {
+    "summary": "删除盘点单明细",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "ids",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/stockTakeOrder/{ids}": {
+   "delete": {
+    "summary": "删除盘点单",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "ids",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrderDetail/{ids}": {
+   "delete": {
+    "summary": "删除调拨单明细",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "ids",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/storage/allocateOrder/{ids}": {
+   "delete": {
+    "summary": "删除调拨单",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "ids",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/prod/stockPendingOrder/{ids}": {
+   "delete": {
+    "summary": "删除待入库工单",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "ids",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  },
+  "/error/errorOrder/{ids}": {
+   "delete": {
+    "summary": "删除异常工单",
+    "bodyRef": null,
+    "params": [
+     {
+      "name": "ids",
+      "in": "path",
+      "required": true
+     }
+    ]
+   }
+  }
+ },
+ "schemas": {
+  "StockTakeOrderDetailBo": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "id:string",
+   "factoryCode:string",
+   "stockTakeNumber:string",
+   "materialCode:string",
+   "materialName:string",
+   "specification:string",
+   "materialType:string",
+   "unitCode:string",
+   "unitName:string",
+   "warehouseCode:string",
+   "warehouseName:string",
+   "reservoirCode:string",
+   "reservoirName:string",
+   "locationCode:string",
+   "locationName:string",
+   "availableQuantity:integer",
+   "stockTakeQuantity:integer",
+   "inboundBatchNo:string",
+   "inStorageDate:string",
+   "remark:string",
+   "createByName:string",
+   "updateByName:string"
+  ],
+  "AllocateOrderDetailBo": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "id:string",
+   "factoryCode:string",
+   "allocateNumber:string",
+   "materialCode:string",
+   "materialName:string",
+   "specification:string",
+   "materialType:string",
+   "unitCode:string",
+   "unitName:string",
+   "planAllocateQuantity:integer",
+   "outQuantity:integer",
+   "inQuantity:string",
+   "realQuantity:integer",
+   "inboundBatchNo:string",
+   "itemNo:string",
+   "reservoirCode:string",
+   "reservoirName:string",
+   "locationCode:string",
+   "locationName:string",
+   "allocateStatus:string",
+   "createByName:string",
+   "updateByName:string"
+  ],
+  "StockPendingOrderBo": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "id:string",
+   "workshop:string",
+   "workCenter:string",
+   "orderNo:string",
+   "batchNo:string",
+   "materialCode:string",
+   "materialName:string",
+   "materialType:string",
+   "specification:string",
+   "unitCode:string",
+   "quantity:number",
+   "completeDate:string",
+   "status:string",
+   "inStockQuantity:number",
+   "waitStockQuantity:number",
+   "factoryCode:string",
+   "remark:string",
+   "queryStatusList:array",
+   "workshopList:array"
+  ],
+  "ErrorOrderBo": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "id:string",
+   "errorOrderNo:string",
+   "status:string",
+   "statusList:string",
+   "errorType:string",
+   "workshop:string",
+   "workCenter:string",
+   "orderNo:string",
+   "processCode:string",
+   "processName:string",
+   "errorIssue:string",
+   "reporterCode:string",
+   "reporterName:string",
+   "reporterTime:string",
+   "handlerCode:string",
+   "handlerName:string",
+   "handlingTime:string",
+   "attachment1:string",
+   "errorReason:string",
+   "handlingMeasure:string",
+   "factoryCode:string",
+   "remark:string"
+  ],
+  "StockTakeOrder": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "tenantId:string",
+   "id:string",
+   "delFlag:string",
+   "version:integer",
+   "factoryCode:string",
+   "stockTakeNumber:string",
+   "stockTakeType:string",
+   "status:string",
+   "warehouseCode:string",
+   "warehouseName:string",
+   "reservoirCode:string",
+   "reservoirName:string",
+   "locationCode:string",
+   "locationName:string",
+   "startTime:string",
+   "endTime:string",
+   "beginTime:string",
+   "finishTime:string",
+   "stockTakeScope:string",
+   "stockTakeUser:string",
+   "stockTakeOrderDetailList:array",
+   "waitTakeCount:integer",
+   "takingCount:integer",
+   "completedTakeCount:integer",
+   "createByName:string",
+   "updateByName:string",
+   "queryStatusList:array",
+   "warehouseList:array",
+   "stockTakeNumberLike:string"
+  ],
+  "AllocateOrder": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "tenantId:string",
+   "id:string",
+   "delFlag:string",
+   "version:integer",
+   "factoryCode:string",
+   "allocateNumber:string",
+   "businessType:string",
+   "sourceWarehouseCode:string",
+   "sourceWarehouseName:string",
+   "targetWarehouseCode:string",
+   "targetWarehouseName:string",
+   "status:string",
+   "remark:string",
+   "planAllocateQuantitySum:integer",
+   "outQuantitySum:integer",
+   "inQuantitySum:string",
+   "allocateOrderDetailList:array",
+   "createByName:string",
+   "updateByName:string",
+   "sourceWarehouseList:array",
+   "targetWarehouseList:array",
+   "queryStatusList:array",
+   "reservoirCode:string",
+   "reservoirName:string",
+   "locationCode:string",
+   "locationName:string"
+  ],
+  "AllocateOrderDetail": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "tenantId:string",
+   "id:string",
+   "delFlag:string",
+   "version:integer",
+   "factoryCode:string",
+   "allocateNumber:string",
+   "materialCode:string",
+   "materialName:string",
+   "specification:string",
+   "materialType:string",
+   "unitCode:string",
+   "unitName:string",
+   "inventoryUnitCode:string",
+   "inventoryUnitName:string",
+   "inventoryQuantity:number",
+   "auxiliaryUnitCode:string",
+   "auxiliaryUnitName:string",
+   "auxiliaryQuantity:number",
+   "planAllocateQuantity:number",
+   "outQuantity:number",
+   "inQuantity:number",
+   "realQuantity:number",
+   "inboundBatchNo:string",
+   "itemNo:string",
+   "reservoirCode:string",
+   "reservoirName:string",
+   "locationCode:string",
+   "locationName:string",
+   "allocateStatus:string",
+   "inputQuantity:number",
+   "stockDetailList:array",
+   "waitOutQuantity:number",
+   "waitInQuantity:number",
+   "createByName:string",
+   "updateByName:string",
+   "materialKeyword:string",
+   "materialPicture:string"
+  ],
+  "StockPendingPushDownDTO": [
+   "ids:array",
+   "details:array",
+   "warehouseCode:string",
+   "warehouseName:string",
+   "remark:string",
+   "oneClickInbound:boolean"
+  ],
+  "StockPendingOrder": [
+   "createDept:integer",
+   "createBy:integer",
+   "createTime:string",
+   "updateBy:integer",
+   "updateTime:string",
+   "params:object",
+   "selectorFuzzyQuery:boolean",
+   "tenantId:string",
+   "id:string",
+   "workshop:string",
+   "workCenter:string",
+   "orderNo:string",
+   "batchNo:string",
+   "materialCode:string",
+   "materialName:string",
+   "materialType:string",
+   "specification:string",
+   "unitCode:string",
+   "inventoryUnitCode:string",
+   "inventoryUnitName:string",
+   "inventoryQuantity:number",
+   "auxiliaryUnitCode:string",
+   "auxiliaryUnitName:string",
+   "auxiliaryQuantity:number",
+   "quantity:number",
+   "completeDate:string",
+   "status:string",
+   "inStockQuantity:number",
+   "waitStockQuantity:number",
+   "factoryCode:string",
+   "remark:string",
+   "delFlag:string",
+   "version:integer",
+   "warehouseCode:string",
+   "warehouseName:string",
+   "reservoirCode:string",
+   "reservoirName:string",
+   "locationCode:string",
+   "locationName:string",
+   "inputQuantity:number",
+   "productionDate:string",
+   "shelfLifeEnabled:string"
+  ],
+  "ReportErrorFromExecutionBo": [
+   "errorType:string",
+   "errorIssue:string",
+   "attachment1:string",
+   "processTaskNo:string",
+   "orderNo:string",
+   "workshop:string",
+   "workCenter:string",
+   "processCode:string",
+   "processName:string"
+  ]
+ }
+}

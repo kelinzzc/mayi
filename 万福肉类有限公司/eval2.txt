@@ -1,0 +1,1639 @@
+# Dimension 2: paragraph layout
+source: D:\蚂蚁\万福肉类有限公司\数字化水平评测申报书.docx
+location_base: /word/document.xml/w:body/
+syntax: [P<n> ...] starts a paragraph; listed defaults apply when omitted; other missing attributes are unset/inherited; null overrides a default with unset/inherited.
+defaults: part="word/document.xml"
+definitions: @v1 spacing={"line":"580","lineRule":"exact"}; @v2 indent={"leftChars":"406","left":"853","firstLineChars":"50","firstLine":"160"}; @v3 spacing={"line":"360","lineRule":"auto"}; @v4 spacing={"line":"590","lineRule":"exact"}; @v5 indent={"firstLineChars":"0","firstLine":"0"}; @v6 tabs=[{"val":"right","leader":"dot","pos":"8844"}]; @v7 indent={"leftChars":"0","left":"0","firstLineChars":"100","firstLine":"320"}; @v8 indent={"leftChars":"0","left":"0","firstLine":"640"}; @v9 indent={"leftChars":"0","left":"0","firstLineChars":"300","firstLine":"960"}; @v10 tabs=[{"val":"right","leader":"dot","pos":"8296"}]; @v11 indent={"firstLineChars":"200","firstLine":"640"}; @v12 spacing={"line":"560","lineRule":"exact"}; @v13 spacing={"before":"40","after":"40","line":"300","lineRule":"auto"}; @v14 numbering={"num_id":"2","level":"0"}; @v15 indent={"firstLineChars":"200","firstLine":"480"}; @v16 spacing={"line":"240","lineRule":"auto"}; @v17 numbering={"num_id":"3","level":"0"}; @v18 numbering={"num_id":"4","level":"0"}; @v19 numbering={"num_id":"5","level":"0"}; @v20 numbering={"num_id":"6","level":"0"}
+text_policy: full text is emitted without truncation.
+omitted: record_type=paragraph; repeated default values; xpath because it equals location; raw XML.
+normalized: loc is body[/row/cell/block] indexes relative to location_base; @v references definitions; line_spacing duplicates spacing.line; border XML is losslessly compacted by tag and attributes.
+
+[P1 section=1 loc=1 align="left" spacing=@v1 widow=true special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"0","w:name":"_Toc26127"},"location":"/w:document/w:body/w:p[1]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"1","w:name":"_Toc13824"},"location":"/w:document/w:body/w:p[1]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"2","w:name":"_Toc8286"},"location":"/w:document/w:body/w:p[1]/w:bookmarkStart[3]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"3","w:name":"_Toc27347"},"location":"/w:document/w:body/w:p[1]/w:bookmarkStart[4]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"4","w:name":"_Toc14680"},"location":"/w:document/w:body/w:p[1]/w:bookmarkStart[5]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"0"},"location":"/w:document/w:body/w:p[1]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"1"},"location":"/w:document/w:body/w:p[1]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"2"},"location":"/w:document/w:body/w:p[1]/w:bookmarkEnd[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"3"},"location":"/w:document/w:body/w:p[1]/w:bookmarkEnd[4]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"4"},"location":"/w:document/w:body/w:p[1]/w:bookmarkEnd[5]"}]]
+附件1
+
+[P2 section=1 loc=2 indent={"left":"977"} spacing={"before":"36"}]
+<empty/>
+
+[P3 section=1 loc=3 align="center"]
+大厂回族自治县万福肉类有限公司企业
+
+[P4 section=1 loc=4 align="center"]
+数字化水平评测申报书
+
+[P5 section=1 loc=5 align="center"]
+<empty/>
+
+[P6 section=1 loc=6 align="center"]
+<empty/>
+
+[P7 section=1 loc=7 align="center"]
+<empty/>
+
+[P8 section=1 loc=8 align="center"]
+<empty/>
+
+[P9 section=1 loc=9 style="21"]
+<empty/>
+
+[P10 section=1 loc=10 align="left" indent=@v2 spacing=@v3]
+企业名称：大厂回族自治县万福肉类有限公司
+
+[P11 section=1 loc=11 align="left" indent=@v2 spacing=@v3]
+企业地址：大厂回族自治县祁各庄镇定福庄村 
+
+[P12 section=1 loc=12 align="left" indent=@v2 spacing=@v3]
+联 系 人：周娣                          
+
+[P13 section=1 loc=13 align="left" indent=@v2 spacing=@v3]
+联系电话：13811948080                   
+
+[P14 section=1 loc=14 align="center"]
+<empty/>
+
+[P15 section=1 loc=15 align="center"]
+<empty/>
+
+[P16 section=1 loc=16 style="21" indent={"firstLine":"720"}]
+<empty/>
+
+[P17 section=1 loc=17 align="center"]
+<empty/>
+
+[P18 section=1 loc=18 align="center"]
+申报日期：2026年   月   日
+
+[P19 section=1 loc=19 align="center"]
+<empty/>
+
+[P20 section=2 loc=20 align="center" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"5","w:name":"_Toc134099638"},"location":"/w:document/w:body/w:p[20]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"6","w:name":"_Toc134515909"},"location":"/w:document/w:body/w:p[20]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"7","w:name":"_Toc134043496"},"location":"/w:document/w:body/w:p[20]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"5"},"location":"/w:document/w:body/w:p[20]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"6"},"location":"/w:document/w:body/w:p[20]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"7"},"location":"/w:document/w:body/w:p[20]/w:bookmarkEnd[3]"}]]
+申报材料真实性声明
+
+[P21 section=2 loc=21 align="center" indent={"right":"240"} spacing=@v1]
+<empty/>
+
+[P22 section=2 loc=22 align="center"]
+本公司声明，本公司所提交的所有资料是真实、完整、有效的，如存在提供虚假资料或凭证行为，无论项目最终是否获得资助，由此产生的法律责任及其他所有后果，本公司都将全部承担。在不涉及商业机密的情况下，自愿与其他企业分享经验。
+
+[P23 section=2 loc=23 align="left" spacing=@v1 widow=true]
+<empty/>
+
+[P24 section=2 loc=24 align="left" spacing=@v1]
+<empty/>
+
+[P25 section=2 loc=25 indent={"right":"238"} spacing=@v4]
+法定代表人签字（或签章）：            
+
+[P26 section=2 loc=26 indent={"right":"238"} spacing=@v4]
+企业名称（盖章）：
+
+[P27 section=2 loc=27 indent={"right":"240"} spacing=@v1]
+<empty/>
+
+[P28 section=2 loc=28 indent={"right":"240"} spacing=@v1]
+<empty/>
+
+[P29 section=2 loc=29 indent={"right":"240"} spacing=@v1]
+<empty/>
+
+[P30 section=2 loc=30 align="right" indent={"right":"238"} spacing=@v4]
+年   月   日
+
+[P31 section=3 loc=31 align="center"]
+目  录
+
+[P32 section=3 loc=32 align="center"]
+（填写完成后请更新页码）
+
+[P33 section=3 loc=33 style="TOC1" indent=@v5 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc12988","w:history":"1"},"text":"1.评测申请表\t- 11 -","location":"/w:document/w:body/w:p[33]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[33]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[33]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[33]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[33]/w:hyperlink/w:r[9]/w:fldChar"}]]
+1.评测申请表	- 11 -
+
+[P34 section=3 loc=34 style="TOC1" indent=@v5 tabs=@v6 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[34]/w:r[1]/w:fldChar"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[34]/w:r[2]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[34]/w:r[3]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:r[4]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[34]/w:r[5]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:r[6]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[34]/w:r[7]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:r[8]/w:instrText"},{"tag":"w:instrText","location":"/w:document/w:body/w:p[34]/w:r[9]/w:instrText"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:r[10]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[34]/w:r[11]/w:fldChar"},{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc12988","w:history":"1"},"text":"2.企业概况\t- 11 -","location":"/w:document/w:body/w:p[34]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[34]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[34]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[34]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[34]/w:hyperlink/w:r[9]/w:fldChar"}]]
+2.企业概况	- 11 -
+
+[P35 section=3 loc=35 style="TOC2" indent=@v7 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc29270","w:history":"1"},"text":"2.1基本情况\t- 12 -","location":"/w:document/w:body/w:p[35]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[35]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[35]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[35]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[35]/w:hyperlink/w:r[9]/w:fldChar"}]]
+2.1基本情况	- 12 -
+
+[P36 section=3 loc=36 style="TOC2" indent=@v7 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc15141","w:history":"1"},"text":"2.2主营业务\t- 12 -","location":"/w:document/w:body/w:p[36]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[36]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[36]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[36]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[36]/w:hyperlink/w:r[9]/w:fldChar"}]]
+2.2主营业务	- 12 -
+
+[P37 section=3 loc=37 style="TOC1" indent=@v5 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc26894","w:history":"1"},"text":"3.数字化改造后水平情况\t- 12 -","location":"/w:document/w:body/w:p[37]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[37]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[37]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[37]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[37]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.数字化改造后水平情况	- 12 -
+
+[P38 section=3 loc=38 style="TOC2" indent=@v7 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc10434","w:history":"1"},"text":"3.1数字化基础\t- 12 -","location":"/w:document/w:body/w:p[38]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[38]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[38]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[38]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[38]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1数字化基础	- 12 -
+
+[P39 section=3 loc=39 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc9739","w:history":"1"},"text":"3.1.1设备系统\t- 12 -","location":"/w:document/w:body/w:p[39]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[39]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[39]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[39]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[39]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.1设备系统	- 12 -
+
+[P40 section=3 loc=40 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc28402","w:history":"1"},"text":"3.1.1.1网络建设\t- 12 -","location":"/w:document/w:body/w:p[40]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[40]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[40]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[40]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[40]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.1.1网络建设	- 12 -
+
+[P41 section=3 loc=41 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc12327","w:history":"1"},"text":"3.1.1.2设备数字化\t- 13 -","location":"/w:document/w:body/w:p[41]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[41]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[41]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[41]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[41]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.1.2设备数字化	- 13 -
+
+[P42 section=3 loc=42 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc15930","w:history":"1"},"text":"3.1.1.3设备联网\t- 14 -","location":"/w:document/w:body/w:p[42]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[42]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[42]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[42]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[42]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.1.3设备联网	- 14 -
+
+[P43 section=3 loc=43 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc28321","w:history":"1"},"text":"3.1.2数据采集\t- 14 -","location":"/w:document/w:body/w:p[43]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[43]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[43]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[43]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[43]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.2数据采集	- 14 -
+
+[P44 section=3 loc=44 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc7805","w:history":"1"},"text":"3.1.3信息系统\t- 15 -","location":"/w:document/w:body/w:p[44]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[44]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[44]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[44]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[44]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.3信息系统	- 15 -
+
+[P45 section=3 loc=45 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc6372","w:history":"1"},"text":"3.1.4信息安全\t- 15 -","location":"/w:document/w:body/w:p[45]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[45]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[45]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[45]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[45]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.4信息安全	- 15 -
+
+[P46 section=3 loc=46 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc25645","w:history":"1"},"text":"3.1.4.1网络安全\t- 15 -","location":"/w:document/w:body/w:p[46]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[46]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[46]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[46]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[46]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.4.1网络安全	- 15 -
+
+[P47 section=3 loc=47 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc2439","w:history":"1"},"text":"3.1.4.2数据安全\t- 16 -","location":"/w:document/w:body/w:p[47]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[47]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[47]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[47]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[47]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.1.4.2数据安全	- 16 -
+
+[P48 section=3 loc=48 style="TOC2" indent=@v7 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc8135","w:history":"1"},"text":"3.2数字化管理\t- 17 -","location":"/w:document/w:body/w:p[48]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[48]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[48]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[48]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[48]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2数字化管理	- 17 -
+
+[P49 section=3 loc=49 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc13903","w:history":"1"},"text":"3.2.1规划管理\t- 17 -","location":"/w:document/w:body/w:p[49]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[49]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[49]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[49]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[49]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2.1规划管理	- 17 -
+
+[P50 section=3 loc=50 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc25167","w:history":"1"},"text":"3.2.1.1规划实施\t- 17 -","location":"/w:document/w:body/w:p[50]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[50]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[50]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[50]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[50]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2.1.1规划实施	- 17 -
+
+[P51 section=3 loc=51 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc23863","w:history":"1"},"text":"3.2.1.2管理机制\t- 18 -","location":"/w:document/w:body/w:p[51]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[51]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[51]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[51]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[51]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2.1.2管理机制	- 18 -
+
+[P52 section=3 loc=52 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc18100","w:history":"1"},"text":"3.2.2要素保障\t- 18 -","location":"/w:document/w:body/w:p[52]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[52]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[52]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[52]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[52]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2.2要素保障	- 18 -
+
+[P53 section=3 loc=53 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc14030","w:history":"1"},"text":"3.2.2.1人才建设\t- 19 -","location":"/w:document/w:body/w:p[53]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[53]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[53]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[53]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[53]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2.2.1人才建设	- 19 -
+
+[P54 section=3 loc=54 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc28477","w:history":"1"},"text":"3.2.2.2资金保障\t- 19 -","location":"/w:document/w:body/w:p[54]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[54]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[54]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[54]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[54]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.2.2.2资金保障	- 19 -
+
+[P55 section=3 loc=55 style="TOC2" indent=@v7 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc16489","w:history":"1"},"text":"3.3数字化成效\t- 20 -","location":"/w:document/w:body/w:p[55]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[55]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[55]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[55]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[55]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.3数字化成效	- 20 -
+
+[P56 section=3 loc=56 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc24428","w:history":"1"},"text":"3.3.1绿色低碳\t- 20 -","location":"/w:document/w:body/w:p[56]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[56]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[56]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[56]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[56]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.3.1绿色低碳	- 20 -
+
+[P57 section=3 loc=57 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc1273","w:history":"1"},"text":"3.3.2产品质量\t- 21 -","location":"/w:document/w:body/w:p[57]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[57]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[57]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[57]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[57]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.3.2产品质量	- 21 -
+
+[P58 section=3 loc=58 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc7683","w:history":"1"},"text":"3.3.3市场效益\t- 21 -","location":"/w:document/w:body/w:p[58]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[58]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[58]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[58]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[58]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.3.3市场效益	- 21 -
+
+[P59 section=3 loc=59 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc16775","w:history":"1"},"text":"3.3.3.1市场表现\t- 21 -","location":"/w:document/w:body/w:p[59]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[59]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[59]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[59]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[59]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.3.3.1市场表现	- 21 -
+
+[P60 section=3 loc=60 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc10242","w:history":"1"},"text":"3.3.3.2价值效益\t- 22 -","location":"/w:document/w:body/w:p[60]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[60]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[60]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[60]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[60]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.3.3.2价值效益	- 22 -
+
+[P61 section=3 loc=61 style="TOC2" indent=@v7 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc27305","w:history":"1"},"text":"3.4数字化经营\t- 23 -","location":"/w:document/w:body/w:p[61]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[61]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[61]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[61]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[61]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4数字化经营	- 23 -
+
+[P62 section=3 loc=62 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc17633","w:history":"1"},"text":"3.4.1产品生命周期数字化\t- 23 -","location":"/w:document/w:body/w:p[62]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[62]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[62]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[62]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[62]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.1产品生命周期数字化	- 23 -
+
+[P63 section=3 loc=63 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc610","w:history":"1"},"text":"3.4.1.1产品设计*（本次改造-产品设计）\t- 23 -","location":"/w:document/w:body/w:p[63]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[63]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[63]/w:hyperlink/w:r[9]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[63]/w:hyperlink/w:r[11]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[63]/w:hyperlink/w:r[13]/w:fldChar"}]]
+3.4.1.1产品设计*（本次改造-产品设计）	- 23 -
+
+[P64 section=3 loc=64 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc3412","w:history":"1"},"text":"3.4.1.2工艺设计\t- 23 -","location":"/w:document/w:body/w:p[64]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[64]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[64]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[64]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[64]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.1.2工艺设计	- 23 -
+
+[P65 section=3 loc=65 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc27217","w:history":"1"},"text":"3.4.1.3营销管理*\t- 24 -","location":"/w:document/w:body/w:p[65]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[65]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[65]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[65]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[65]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.1.3营销管理*	- 24 -
+
+[P66 section=3 loc=66 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc16719","w:history":"1"},"text":"3.4.1.4售后服务\t- 24 -","location":"/w:document/w:body/w:p[66]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[66]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[66]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[66]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[66]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.1.4售后服务	- 24 -
+
+[P67 section=3 loc=67 style="TOC3" indent={"leftChars":"0","left":"0","firstLine":"560"} tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc31779","w:history":"1"},"text":".4.2生产执行数字化\t- 24 -","location":"/w:document/w:body/w:p[67]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[67]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[67]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[67]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[67]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.2生产执行数字化	- 24 -
+
+[P68 section=3 loc=68 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc12082","w:history":"1"},"text":"3.4.2.1计划排程\t- 24 -","location":"/w:document/w:body/w:p[68]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[68]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[68]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[68]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[68]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.2.1计划排程	- 24 -
+
+[P69 section=3 loc=69 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc17042","w:history":"1"},"text":"3.4.2.2生产管控*\t- 24 -","location":"/w:document/w:body/w:p[69]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[69]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[69]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[69]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[69]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.2.2生产管控*	- 24 -
+
+[P70 section=3 loc=70 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc15678","w:history":"1"},"text":"3.4.2.3质量管理*\t- 24 -","location":"/w:document/w:body/w:p[70]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[70]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[70]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[70]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[70]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.2.3质量管理*	- 24 -
+
+[P71 section=3 loc=71 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc16260","w:history":"1"},"text":"3.4.2.4设备管理*\t- 24 -","location":"/w:document/w:body/w:p[71]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[71]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[71]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[71]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[71]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.2.4设备管理*	- 24 -
+
+[P72 section=3 loc=72 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc28610","w:history":"1"},"text":"3.4.2.5安全生产*\t- 25 -","location":"/w:document/w:body/w:p[72]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[72]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[72]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[72]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[72]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.2.5安全生产*	- 25 -
+
+[P73 section=3 loc=73 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc20489","w:history":"1"},"text":"3.4.2.6能耗管理*\t- 25 -","location":"/w:document/w:body/w:p[73]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[73]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[73]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[73]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[73]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.2.6能耗管理*	- 25 -
+
+[P74 section=3 loc=74 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc22945","w:history":"1"},"text":"3.4.3供应链数字化\t- 25 -","location":"/w:document/w:body/w:p[74]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[74]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[74]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[74]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[74]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.3供应链数字化	- 25 -
+
+[P75 section=3 loc=75 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc1344","w:history":"1"},"text":"3.4.3.1采购管理*\t- 25 -","location":"/w:document/w:body/w:p[75]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[75]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[75]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[75]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[75]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.3.1采购管理*	- 25 -
+
+[P76 section=3 loc=76 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc4642","w:history":"1"},"text":"3.4.3.2仓储物流*\t- 25 -","location":"/w:document/w:body/w:p[76]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[76]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[76]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[76]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[76]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.3.2仓储物流*	- 25 -
+
+[P77 section=3 loc=77 style="TOC3" indent=@v8 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc16748","w:history":"1"},"text":"3.4.4管理决策数字化\t- 25 -","location":"/w:document/w:body/w:p[77]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[77]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[77]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[77]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[77]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.4管理决策数字化	- 25 -
+
+[P78 section=3 loc=78 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc25132","w:history":"1"},"text":"3.4.4.1财务管理*\t- 25 -","location":"/w:document/w:body/w:p[78]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[78]/w:hyperlink/w:r[5]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[78]/w:hyperlink/w:r[6]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[78]/w:hyperlink/w:r[8]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[78]/w:hyperlink/w:r[10]/w:fldChar"}]]
+3.4.4.1财务管理*	- 25 -
+
+[P79 section=3 loc=79 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc8903","w:history":"1"},"text":"3.4.4.2人力资源\t- 25 -","location":"/w:document/w:body/w:p[79]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[79]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[79]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[79]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[79]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.4.2人力资源	- 25 -
+
+[P80 section=3 loc=80 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc11344","w:history":"1"},"text":"3.4.4.3协同办公\t- 26 -","location":"/w:document/w:body/w:p[80]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[80]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[80]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[80]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[80]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.4.3协同办公	- 26 -
+
+[P81 section=3 loc=81 style="TOC4" indent=@v9 tabs=@v6 special=[{"tag":"w:hyperlink","attrs":{"w:anchor":"_Toc20949","w:history":"1"},"text":"3.4.4.4决策支持\t- 26 -","location":"/w:document/w:body/w:p[81]/w:hyperlink"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:p[81]/w:hyperlink/w:r[4]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:p[81]/w:hyperlink/w:r[5]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:p[81]/w:hyperlink/w:r[7]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[81]/w:hyperlink/w:r[9]/w:fldChar"}]]
+3.4.4.4决策支持	- 26 -
+
+[P82 section=3 loc=82 style="TOC1" indent=@v5 tabs=@v6 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:p[82]/w:r/w:fldChar"}]]
+<empty/>
+
+[P83 section=3 loc=83 align="left" indent={"firstLine":"640"} spacing={"line":"480","lineRule":"auto"}]
+<empty/>
+
+[P84 section=4 loc=84 style="2" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"8","w:name":"_Toc23183"},"location":"/w:document/w:body/w:p[84]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"9","w:name":"_Toc14066"},"location":"/w:document/w:body/w:p[84]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"10","w:name":"_Toc12988"},"location":"/w:document/w:body/w:p[84]/w:bookmarkStart[3]"}]]
+1.评测申请表
+
+[P85 section=4 loc=85 align="center" spacing={"line":"700","lineRule":"exact"} widow=true]
+中小企业数字化水平评测申请表
+
+[P86 section=4 table=1 row=1 cell=1 loc=86/1/1/2 align="center"]
+企业名称
+
+[P87 section=4 table=1 row=1 cell=2 loc=86/1/2/2 align="center" tabs=[{"val":"center","pos":"3212"},{"val":"left","pos":"5233"}]]
+大厂回族自治县万福肉类有限公司
+
+[P88 section=4 table=1 row=2 cell=1 loc=86/2/1/2 align="center"]
+地    址
+
+[P89 section=4 table=1 row=2 cell=2 loc=86/2/2/2 align="center"]
+大厂回族自治县祁各庄镇定福庄村
+
+[P90 section=4 table=1 row=3 cell=1 loc=86/3/1/2 align="center"]
+所属县区
+
+[P91 section=4 table=1 row=3 cell=2 loc=86/3/2/2 align="center"]
+大厂回族自治县
+
+[P92 section=4 table=1 row=3 cell=3 loc=86/3/3/2 align="center"]
+所属行业
+
+[P93 section=4 table=1 row=3 cell=4 loc=86/3/4/2 align="center"]
+C4190
+
+[P94 section=4 table=1 row=4 cell=1 loc=86/4/1/2 align="center"]
+企业所属试点行业
+
+[P95 section=4 table=1 row=4 cell=2 loc=86/4/2/2 align="left" widow=true]
+□汽车零部件及配件制造（汽车制造业）
+
+[P96 section=4 table=1 row=4 cell=2 loc=86/4/2/3 align="left" widow=true]
+□电子元器件制造（计算机、通信和其他电子设备制造业）
+
+[P97 section=4 table=1 row=4 cell=2 loc=86/4/2/4 align="left" widow=true]
+□智能装备及关键部件制造（通用设备制造业）
+
+[P98 section=4 table=1 row=4 cell=2 loc=86/4/2/5 align="left" widow=true]
+<symbol font='Wingdings 2' char='0052'>都市食品加工制造（轻工纺织业）
+
+[P99 section=4 table=1 row=5 cell=1 loc=86/5/1/2 align="center"]
+法定代表人
+
+[P100 section=4 table=1 row=5 cell=2 loc=86/5/2/2 align="center"]
+唐海军
+
+[P101 section=4 table=1 row=5 cell=3 loc=86/5/3/2 align="center"]
+统一社会信用代码
+
+[P102 section=4 table=1 row=5 cell=4 loc=86/5/4/2 align="center" widow=true]
+911310286622354828
+
+[P103 section=4 table=1 row=6 cell=1 loc=86/6/1/2 align="center"]
+联 系 人
+
+[P104 section=4 table=1 row=6 cell=2 loc=86/6/2/2 align="center"]
+周娣
+
+[P105 section=4 table=1 row=6 cell=3 loc=86/6/3/2 align="center"]
+联系电话
+
+[P106 section=4 table=1 row=6 cell=4 loc=86/6/4/2 align="center"]
+13811948080
+
+[P107 section=4 table=1 row=7 cell=1 loc=86/7/1/2 align="center"]
+改造前
+
+[P108 section=4 table=1 row=7 cell=1 loc=86/7/1/3 align="center"]
+评测等级
+
+[P109 section=4 table=1 row=7 cell=2 loc=86/7/2/2 align="center"]
+无等级
+
+[P110 section=4 table=1 row=7 cell=3 loc=86/7/3/2 align="center"]
+改造后
+
+[P111 section=4 table=1 row=7 cell=3 loc=86/7/3/3 align="center"]
+评测等级
+
+[P112 section=4 table=1 row=7 cell=4 loc=86/7/4/2 align="center"]
+二级
+
+[P113 section=4 table=1 row=8 cell=1 loc=86/8/1/2 align="center"]
+企业类型
+
+[P114 section=4 table=1 row=8 cell=2 loc=86/8/2/2 align="center" widow=true]
+☐国有<symbol font='Wingdings 2' char='0052'>民营 ☐外资 ☐混合所有制 ☐其他，请说明
+
+[P115 section=4 table=1 row=9 cell=1 loc=86/9/1/2 align="center"]
+企业规模
+
+[P116 section=4 table=1 row=9 cell=2 loc=86/9/2/2 align="center" widow=true]
+☐中型企业    <symbol font='Wingdings 2' char='0052'>小型企业    ☐微型企业
+
+[P117 section=4 table=1 row=10 cell=1 loc=86/10/1/2 align="center" widow=true]
+<empty/>
+
+[P118 section=4 table=1 row=10 cell=2 loc=86/10/2/2 align="center" widow=true]
+<symbol font='Wingdings 2' char='0052'>规模以上企业     ☐规模以下企业
+
+[P119 section=4 table=1 row=11 cell=1 loc=86/11/1/2 align="center"]
+2024年
+
+[P120 section=4 table=1 row=11 cell=2 loc=86/11/2/2 align="center" widow=true]
+营业收入（万元）
+
+[P121 section=4 table=1 row=11 cell=3 loc=86/11/3/2 align="center"]
+9130.75
+
+[P122 section=4 table=1 row=12 cell=1 loc=86/12/1/2 align="center" widow=true]
+<empty/>
+
+[P123 section=4 table=1 row=12 cell=2 loc=86/12/2/2 align="center" widow=true]
+营业成本（万元）
+
+[P124 section=4 table=1 row=12 cell=3 loc=86/12/3/2 align="center"]
+8884.01
+
+[P125 section=4 table=1 row=13 cell=1 loc=86/13/1/2 align="center" widow=true]
+<empty/>
+
+[P126 section=4 table=1 row=13 cell=2 loc=86/13/2/2 align="center" widow=true]
+人数
+
+[P127 section=4 table=1 row=13 cell=3 loc=86/13/3/2 align="center"]
+18
+
+[P128 section=4 table=1 row=14 cell=1 loc=86/14/1/2 align="center"]
+2025年
+
+[P129 section=4 table=1 row=14 cell=2 loc=86/14/2/2 align="center" widow=true]
+营业收入（万元）
+
+[P130 section=4 table=1 row=14 cell=3 loc=86/14/3/2 align="center"]
+5767.33
+
+[P131 section=4 table=1 row=15 cell=1 loc=86/15/1/2 align="center" widow=true tabs=@v10]
+<empty/>
+
+[P132 section=4 table=1 row=15 cell=2 loc=86/15/2/2 align="center" widow=true]
+营业成本（万元）
+
+[P133 section=4 table=1 row=15 cell=3 loc=86/15/3/2 align="center"]
+5674.45
+
+[P134 section=4 table=1 row=16 cell=1 loc=86/16/1/2 align="center" widow=true tabs=@v10]
+<empty/>
+
+[P135 section=4 table=1 row=16 cell=2 loc=86/16/2/2 align="center" widow=true]
+人数
+
+[P136 section=4 table=1 row=16 cell=3 loc=86/16/3/2 align="center"]
+16
+
+[P137 section=4 table=1 row=17 cell=1 loc=86/17/1/2 align="center"]
+近三年总数字化投入（万元）
+
+[P138 section=4 table=1 row=17 cell=2 loc=86/17/2/2 align="center"]
+42.7
+
+[P139 section=4 table=1 row=18 cell=1 loc=86/18/1/2 align="left"]
+法定代表人签字（或签章） ：                                
+
+[P140 section=4 table=1 row=18 cell=1 loc=86/18/1/3 align="left"]
+<empty/>
+
+[P141 section=4 table=1 row=18 cell=1 loc=86/18/1/4 align="left"]
+企 业 名 称：
+
+[P142 section=4 table=1 row=18 cell=1 loc=86/18/1/5 align="left"]
+（盖章）
+
+[P143 section=4 table=1 row=18 cell=1 loc=86/18/1/6 align="left"]
+                    年   月   日
+
+[P144 section=4 table=1 row=18 cell=2 loc=86/18/2/2 align="left"]
+县（市、区）工业和信息化主管部门 ：                                
+
+[P145 section=4 table=1 row=18 cell=2 loc=86/18/2/3 align="left"]
+（盖章）
+
+[P146 section=4 table=1 row=18 cell=2 loc=86/18/2/4 align="left" indent={"leftChars":"100","left":"210"}]
+<empty/>
+
+[P147 section=4 table=1 row=18 cell=2 loc=86/18/2/5]
+<empty/>
+
+[P148 section=4 table=1 row=18 cell=2 loc=86/18/2/6]
+                        年   月   日                                                                 
+
+[P149 section=4 loc=87 style="2" special=[{"tag":"w:bookmarkEnd","attrs":{"w:id":"8"},"location":"/w:document/w:body/w:p[86]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"9"},"location":"/w:document/w:body/w:p[86]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"10"},"location":"/w:document/w:body/w:p[86]/w:bookmarkEnd[3]"}]]
+
+2.企业概况
+
+[P150 section=4 loc=88 style="3" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"11","w:name":"_Toc22184"},"location":"/w:document/w:body/w:p[87]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"12","w:name":"_Toc25096"},"location":"/w:document/w:body/w:p[87]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"13","w:name":"_Toc29270"},"location":"/w:document/w:body/w:p[87]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"11"},"location":"/w:document/w:body/w:p[87]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"12"},"location":"/w:document/w:body/w:p[87]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"13"},"location":"/w:document/w:body/w:p[87]/w:bookmarkEnd[3]"}]]
+2.1基本情况
+
+[P151 section=4 loc=89 indent=@v11 spacing=@v12]
+大厂回族自治县万福肉类有限公司坐落于河北省廊坊市大厂回族自治县祁各庄镇定福庄村，成立于 2007 年 4 月 28 日，法定代表人唐海军，注册资本 1000 万元。公司主营肉牛屠宰、羊肉加工与销售，同时开展速冻生制菜肴制品加工、预包装食品批发零售业务，拥有多项商标与经营许可资质。依托大厂清真肉食产业优势，企业深耕肉类加工领域，严控食品安全，面向市场供应牛羊肉及调理肉制品，坚持合规经营，稳步拓展产销渠道，打造区域特色肉类加工品牌。
+
+[P152 section=4 loc=90 style="3" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"14","w:name":"_Toc2174"},"location":"/w:document/w:body/w:p[89]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"15","w:name":"_Toc12298"},"location":"/w:document/w:body/w:p[89]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"16","w:name":"_Toc15141"},"location":"/w:document/w:body/w:p[89]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"14"},"location":"/w:document/w:body/w:p[89]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"15"},"location":"/w:document/w:body/w:p[89]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"16"},"location":"/w:document/w:body/w:p[89]/w:bookmarkEnd[3]"}]]
+2.2主营业务
+
+[P153 section=4 loc=91 indent=@v11 spacing=@v12 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"17","w:name":"_Toc26894"},"location":"/w:document/w:body/w:p[90]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"18","w:name":"_Toc26907"},"location":"/w:document/w:body/w:p[90]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"19","w:name":"_Toc14211"},"location":"/w:document/w:body/w:p[90]/w:bookmarkStart[3]"}]]
+大厂回族自治县万福肉类有限公司坐落于河北省廊坊市大厂回族自治县祁各庄镇定福庄村，成立于2007年4月28日，法定代表人唐海军，注册资本1000万元。公司主营肉牛屠宰、羊肉加工与销售，同时开展速冻生制菜肴制品加工、预包装食品批发零售业务。依托大厂清真肉食产业优势，企业深耕肉类加工领域，严控食品安全，面向连锁超市、餐饮连锁及食品加工客户供应鲜冻分割牛肉、肥牛系列、调理牛排及牛油、骨类、皮张等牛副产品。
+
+[P154 section=4 loc=92 indent=@v11 spacing=@v12]
+目前企业在生产运营管理平台中建档物料100种，其中自制牛肉分割产品及制品87种，外购原料3种，包装辅料10种；合作客户24家，供应商22家（含肉牛、肉羊养殖户及养殖企业），并已按成品建立产品BOM 87项。主要产品涵盖外脊、里脊、眼肉、上脑、肋排、腱子、牛腩、牛腩块、牛尾、牛舌、板腱、辣椒条等部位分割肉，一号至三号肥牛、雪花肥牛、美式肥牛、胶原肥牛等肥牛产品，战斧牛排、T骨扒等调理牛排，以及牛油、牛骨、皮张等副产品；包装辅料包括白膜、蓝膜、真空袋、热缩袋、纸箱、箱套、打包袋、礼品箱等。
+
+[P155 section=4 loc=93 indent=@v11 spacing=@v12]
+具体的生产工艺流程如下：
+
+[P156 section=4 loc=94 indent=@v11 spacing=@v12]
+整个生产分为活畜接收检验、屠宰、排酸冷却、分割修整、调理成型等核心环节，后续经包装、检验合格后冷藏入库，按需冷链出库发货：
+
+[P157 section=4 loc=95 indent=@v11 spacing=@v12]
+活畜接收检验：进厂活牛、活羊先进行检疫验收，核对来源与健康状况，检验合格后方可投入生产；
+
+[P158 section=4 loc=96 indent=@v11 spacing=@v12]
+屠宰：按屠宰工序完成屠宰、放血、剥皮、去脏、劈半等处理；
+
+[P159 section=4 loc=97 indent=@v11 spacing=@v12]
+排酸冷却：胴体进入排酸间冷却排酸，稳定肉品色泽与品质；
+
+[P160 section=4 loc=98 indent=@v11 spacing=@v12]
+分割修整：依据产品方案剔骨、分割、修整，产出各部位鲜肉、排类、腱子及牛油、骨类、皮张等副产品；
+
+[P161 section=4 loc=99 indent=@v11 spacing=@v12]
+调理成型：对肥牛、牛排等产品进行拼接、修整与定型；
+
+[P162 section=4 loc=100 indent=@v11 spacing=@v12]
+包装入库：检验合格后采用真空袋、热缩袋、纸箱、礼品箱等包装并标注批次，入冷库冷藏、冷冻储存，按需冷链出库发货。
+
+[P163 section=4 table=2 row=1 cell=1 loc=101/1/1/2 align="center" spacing=@v13]
+生产工艺名称（13）
+
+[P164 section=4 table=2 row=1 cell=2 loc=101/1/2/2 align="center" spacing=@v13]
+主要产品（14）
+
+[P165 section=4 table=2 row=1 cell=3 loc=101/1/3/2 align="center" spacing=@v13]
+主要产品产能
+
+[P166 section=4 table=2 row=1 cell=4 loc=101/1/4/2 align="center" spacing=@v13]
+计量单位
+
+[P167 section=4 table=2 row=2 cell=1 loc=101/2/1/2 indent={"firstLine":"420"} spacing=@v13]
+活畜接收检验-屠宰-排酸冷却-分割修整-检验-成品
+
+[P168 section=4 table=2 row=2 cell=2 loc=101/2/2/2 indent={"firstLine":"420"} spacing=@v13]
+鲜冻部位分割牛肉：外脊、里脊、眼肉、上脑、板腱、辣椒条、米龙、霖肉、腱子、牛腩等
+
+[P169 section=4 table=2 row=2 cell=3 loc=101/2/3/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P170 section=4 table=2 row=2 cell=4 loc=101/2/4/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P171 section=4 table=2 row=3 cell=1 loc=101/3/1/2 indent={"firstLine":"420"} spacing=@v13]
+分割修整-调理成型-检验-成品
+
+[P172 section=4 table=2 row=3 cell=2 loc=101/3/2/2 indent={"firstLine":"420"} spacing=@v13]
+肥牛系列：一号肥牛、二号肥牛、三号肥牛、精品一号、雪花肥牛、美式肥牛、胶原肥牛、三筋肥牛
+
+[P173 section=4 table=2 row=3 cell=3 loc=101/3/3/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P174 section=4 table=2 row=3 cell=4 loc=101/3/4/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P175 section=4 table=2 row=4 cell=1 loc=101/4/1/2 indent={"firstLine":"420"} spacing=@v13]
+分割修整-调理成型-检验-成品
+
+[P176 section=4 table=2 row=4 cell=2 loc=101/4/2/2 indent={"firstLine":"420"} spacing=@v13]
+调理牛排：战斧牛排、T骨扒
+
+[P177 section=4 table=2 row=4 cell=3 loc=101/4/3/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P178 section=4 table=2 row=4 cell=4 loc=101/4/4/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P179 section=4 table=2 row=5 cell=1 loc=101/5/1/2 indent={"firstLine":"420"} spacing=@v13]
+分割修整-检验-成品
+
+[P180 section=4 table=2 row=5 cell=2 loc=101/5/2/2 indent={"firstLine":"420"} spacing=@v13]
+牛副产品：牛油、牛骨、牛尾、牛舌、牛心、牛耳、皮张、板筋等
+
+[P181 section=4 table=2 row=5 cell=3 loc=101/5/3/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P182 section=4 table=2 row=5 cell=4 loc=101/5/4/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P183 section=4 table=2 row=6 cell=1 loc=101/6/1/2 indent={"firstLine":"420"} spacing=@v13]
+包装-入库-待售
+
+[P184 section=4 table=2 row=6 cell=2 loc=101/6/2/2 indent={"firstLine":"420"} spacing=@v13]
+预包装产品：真空袋装、热缩袋装、纸箱装、礼品箱装牛羊肉制品
+
+[P185 section=4 table=2 row=6 cell=3 loc=101/6/3/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P186 section=4 table=2 row=6 cell=4 loc=101/6/4/2 align="center" indent={"firstLine":"640"} spacing=@v13]
+<empty/>
+
+[P187 section=4 loc=102 style="a0"]
+<empty/>
+
+[P188 section=4 loc=103 style="2" special=[{"tag":"w:bookmarkEnd","attrs":{"w:id":"17"},"location":"/w:document/w:body/w:p[101]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"18"},"location":"/w:document/w:body/w:p[101]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"19"},"location":"/w:document/w:body/w:p[101]/w:bookmarkEnd[3]"}]]
+3.数字化改造后水平情况
+
+[P189 section=4 loc=104 indent=@v11 spacing=@v12]
+本章节总体要求：参照《中小企业数字化水平评测指标（2024年版）》，以精炼的文字、清晰的图片及截图等形式描述企业改造后数字化基础、管理、成效、经营等方面的数字化水平情况。本章节请企业依据自身实际，勾选相应选项，并依据勾选项，分条展开描述，并提供相关佐证材料。
+
+[P190 section=4 loc=105 style="3" align="both" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"20","w:name":"_Toc16659"},"location":"/w:document/w:body/w:p[103]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"21","w:name":"_Toc30111"},"location":"/w:document/w:body/w:p[103]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"22","w:name":"_Toc10434"},"location":"/w:document/w:body/w:p[103]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"20"},"location":"/w:document/w:body/w:p[103]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"21"},"location":"/w:document/w:body/w:p[103]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"22"},"location":"/w:document/w:body/w:p[103]/w:bookmarkEnd[3]"}]]
+3.1数字化基础
+
+[P191 section=4 loc=106 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"23","w:name":"_Toc4388"},"location":"/w:document/w:body/w:p[104]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"24","w:name":"_Toc9739"},"location":"/w:document/w:body/w:p[104]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"25","w:name":"_Toc23574"},"location":"/w:document/w:body/w:p[104]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"23"},"location":"/w:document/w:body/w:p[104]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"24"},"location":"/w:document/w:body/w:p[104]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"25"},"location":"/w:document/w:body/w:p[104]/w:bookmarkEnd[3]"}]]
+3.1.1设备系统
+
+[P192 section=4 loc=107 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"26","w:name":"_Toc30396"},"location":"/w:document/w:body/w:p[105]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"27","w:name":"_Toc18810"},"location":"/w:document/w:body/w:p[105]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"28","w:name":"_Toc28402"},"location":"/w:document/w:body/w:p[105]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"26"},"location":"/w:document/w:body/w:p[105]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"27"},"location":"/w:document/w:body/w:p[105]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"28"},"location":"/w:document/w:body/w:p[105]/w:bookmarkEnd[3]"}]]
+3.1.1.1网络建设
+
+[P193 section=4 loc=108 indent=@v11 spacing=@v12]
+（多选）企业网络建设连接情况。
+
+[P194 section=4 loc=109 indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>无
+
+[P195 section=4 loc=110 indent=@v11 spacing=@v12]
+□企业车间建成工控网络，支持自动化控制应用
+
+[P196 section=4 loc=111 indent=@v11 spacing=@v12]
+□企业建成应用系统网络，实现大规模设备、人员与信息系统互联，支持大规模设备、人员与信息系统互联
+
+[P197 section=4 loc=112 indent=@v11 spacing=@v12]
+□企业建设/租用5G工业网络，支撑系统互联和网络协同应用，满足AGV、工业互联网等规模化移动应用场景需求
+
+[P198 section=4 loc=113 indent=@v11 spacing=@v12]
+□网络全面覆盖生产现场各环节，具备未来智能化新应用的扩展能力
+
+[P199 section=4 loc=114 style="a0"]
+<empty/>
+
+[P200 section=4 loc=115 style="11" indent={"firstLine":"640"}]
+在网络建设方面企业具备有线网络和无线网络。在无线网络方面：企业全面覆盖Wi-Fi；有线网络方面，有光纤引入，用于摄像头和部分办公电脑办公，企业车间尚未建成工控网路，未划分网络，未进行冗余设计
+
+[P201 section=4 loc=116 style="11" indent={"firstLine":"640"}]
+佐证材料：
+
+[P202 section=4 loc=117 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P203 section=4 loc=118 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"29","w:name":"_Toc12327"},"location":"/w:document/w:body/w:p[116]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"30","w:name":"_Toc9830"},"location":"/w:document/w:body/w:p[116]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"31","w:name":"_Toc6773"},"location":"/w:document/w:body/w:p[116]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"29"},"location":"/w:document/w:body/w:p[116]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"30"},"location":"/w:document/w:body/w:p[116]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"31"},"location":"/w:document/w:body/w:p[116]/w:bookmarkEnd[3]"}]]
+3.1.1.2设备数字化
+
+[P204 section=4 loc=119 indent=@v11 spacing=@v12]
+（单选）应用智能装备或智能化产线，实现的关键工序（设备）数控化率。
+
+[P205 section=4 loc=120 align="left" indent=@v11 spacing=@v12]
+□[0%～10%]
+
+[P206 section=4 loc=121 align="left" indent=@v11 spacing=@v12]
+□(10%,20%]
+
+[P207 section=4 loc=122 align="left" indent=@v11 spacing=@v12]
+□(20%,40%]
+
+[P208 section=4 loc=123 align="left" indent=@v11 spacing=@v12]
+□(40%,60%]
+
+[P209 section=4 loc=124 align="left" indent=@v11 spacing=@v12]
+□(60%,100%]
+
+[P210 section=4 loc=125 align="left" indent=@v11 spacing=@v12]
+具体数据［ ］，其中生产设备数量为［ ］台，实现数字化的生产设备数量为［ ］台
+
+[P211 section=4 loc=126 style="11" indent={"firstLine":"640"}]
+<empty/>
+
+[P212 section=4 loc=127 style="11" indent={"firstLine":"640"}]
+证明材料:
+
+[P213 section=4 loc=128 indent={"firstLine":"640"}]
+由于设备集群太多，部分设备照片如下：
+
+[P214 section=4 loc=129 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P215 section=4 loc=130 indent={"firstLine":"640"} spacing=@v12]
+（说明：写明主要生产设备有哪些，企业全部生产设备（包括本次改造范围内的和改造范围外的全部生产设备，但不包括AGV小车、流水线传送带等辅助生产设备）数量、其中数字化设备数量、联网设备数量分别为多少。
+
+[P216 section=4 loc=131 indent={"firstLine":"640"} spacing=@v12]
+佐证材料：
+
+[P217 section=4 loc=132 spacing=@v12 numbering=@v14]
+包括企业全部生产设备的设备台账（可提供企业固定资产台账中生产设备部分的系统截图或设备管理系统/模块中的生产设备台账或纸质版的生产设备台账等材料，材料需能直观展示生产设备数量）；
+
+[P218 section=4 loc=133 spacing=@v12 numbering=@v14]
+数字化设备台账：应至少包含设备名称、设备数量、使用的数据接口或支持的通讯协议；
+
+[P219 section=4 loc=134 spacing=@v12 numbering=@v14]
+数字化设备照片、配套控制软件照片等证明材料；
+
+[P220 section=4 loc=135 spacing=@v12 numbering=@v14]
+能直观体现联网设备数量的信息系统截图，如SCADA系统截图等；
+
+[P221 section=4 loc=136 spacing=@v12 numbering=@v14]
+其他企业认为需要提供的材料。）
+
+[P222 section=4 loc=137 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P223 section=4 loc=138 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"32","w:name":"_Toc10626"},"location":"/w:document/w:body/w:p[136]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"33","w:name":"_Toc4225"},"location":"/w:document/w:body/w:p[136]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"34","w:name":"_Toc15930"},"location":"/w:document/w:body/w:p[136]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"32"},"location":"/w:document/w:body/w:p[136]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"33"},"location":"/w:document/w:body/w:p[136]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"34"},"location":"/w:document/w:body/w:p[136]/w:bookmarkEnd[3]"}]]
+3.1.1.3设备联网
+
+[P224 section=4 loc=139 align="left" indent=@v11 spacing=@v12]
+（单选）应用智能装备或智能化产线，实现的数字化设备联网率。
+
+[P225 section=4 loc=140 align="left" indent=@v11 spacing=@v12]
+□[0%～10%]
+
+[P226 section=4 loc=141 align="left" indent=@v11 spacing=@v12]
+□(10%,20%]
+
+[P227 section=4 loc=142 align="left" indent=@v11 spacing=@v12]
+□(20%,40%]
+
+[P228 section=4 loc=143 align="left" indent=@v11 spacing=@v12]
+□(40%,60%]
+
+[P229 section=4 loc=144 align="left" indent=@v11 spacing=@v12]
+□(60%,100%]
+
+[P230 section=4 loc=145 align="left" indent=@v11 spacing=@v12]
+具体数据［ ］，其中实现联网的生产设备数量为［ ］台
+
+[P231 section=4 loc=146 indent={"left":"641"} spacing=@v12]
+（说明：同上）
+
+[P232 section=4 loc=147 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P233 section=4 loc=148 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"35","w:name":"_Toc26255"},"location":"/w:document/w:body/w:p[146]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"36","w:name":"_Toc16153"},"location":"/w:document/w:body/w:p[146]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"37","w:name":"_Toc28321"},"location":"/w:document/w:body/w:p[146]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"35"},"location":"/w:document/w:body/w:p[146]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"36"},"location":"/w:document/w:body/w:p[146]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"37"},"location":"/w:document/w:body/w:p[146]/w:bookmarkEnd[3]"}]]
+3.1.2数据采集
+
+[P234 section=4 loc=149 align="left" indent=@v11 spacing=@v12]
+（多选）企业实现数据自动采集的业务环节覆盖范围。
+
+[P235 section=4 loc=150 align="left" indent=@v11 spacing=@v12]
+□无        
+
+[P236 section=4 loc=151 align="left" indent=@v11 spacing=@v12]
+□产品设计  □工艺设计  <symbol font='Wingdings 2' char='0052'>营销管理  □售后服务  
+
+[P237 section=4 loc=152 align="left" indent=@v15 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>计划排程  <symbol font='Wingdings 2' char='0052'>生产管控  <symbol font='Wingdings 2' char='0052'>质量管理  <symbol font='Wingdings 2' char='0052'>设备管理  
+
+[P238 section=4 loc=153 align="left" indent=@v11 spacing=@v12]
+□安全生产  □能耗管理  <symbol font='Wingdings 2' char='0052'>采购管理  <symbol font='Wingdings 2' char='0052'>仓储物流  
+
+[P239 section=4 loc=154 align="left" indent=@v11 spacing=@v12]
+□财务管理  □人力资源
+
+[P240 section=4 loc=155 style="11" indent={"firstLine":"640"}]
+企业数据自动采集已全面覆盖销售管理、计划排程、生产管控、质量管理、设备管理、仓储物流等核心业务环节，实现了各业务场景数据的全面自动采集与跨部门协同贯通，有效消除了信息孤岛，为精细化管理和科学决策提供了坚实的数据基础。
+
+[P241 section=4 loc=156 style="11" indent={"firstLine":"640"}]
+证明材料:
+
+[P242 section=4 loc=157 style="11" indent={"firstLine":"640"}]
+销售管理模块：销售人员根据销售计划情况在系统上自动创建销售订单，销售订单可直接自动下发排产任务。明确销售产品内容、数量和需求日期，提高了整体工作效率。
+
+[P243 section=4 loc=158 align="center" widow=true]
+<empty/>
+
+[P244 section=4 loc=159 style="13" indent={"firstLine":"640"}]
+图:销售管理
+
+[P245 section=4 loc=160 style="11" indent={"firstLine":"640"}]
+计划排程模块：根据销售订单情况和实际生产需求在系统上进行自动排产，排产精确到车间和产线，明确每条产线任务和生产计划时间，安排产线产品的领料需求，明确下发到车间的任务。提高了排产人员的工作效率。
+
+[P246 section=4 loc=161 align="center" widow=true]
+<empty/>
+
+[P247 section=4 loc=162 style="13" indent={"firstLine":"640"}]
+图:生产工单
+
+[P248 section=4 loc=163 align="center" widow=true]
+<empty/>
+
+[P249 section=4 loc=164 style="13" indent={"firstLine":"640"}]
+图:工单用料
+
+[P250 section=4 loc=165 align="center" widow=true]
+<empty/>
+
+[P251 section=4 loc=166 style="13" indent={"firstLine":"640"}]
+图:工序任务单
+
+[P252 section=4 loc=167 style="11" indent={"firstLine":"640"}]
+生产管控模块：根据计划排程下推生成的生产工单，安排生产任务。员工完成单道工序或整张工单的生产任务后，可借助现场终端、手机移动端实时填报完工产量、实际耗用工时等核心生产信息；系统自动汇总数据并生成各类生产报表，同步刷新实时生产进度。模块输出的精准即时数据，可支撑生产进度追踪、生产成本核算、一线员工绩效考核等管理工作，进一步提升车间现场管控效率与生产数据可视化水平。
+
+[P253 section=4 loc=168 style="13" indent=@v5 spacing=@v16]
+<empty/>
+
+[P254 section=4 loc=169 style="13" indent={"firstLine":"640"}]
+图:生产模块
+
+[P255 section=4 loc=170 style="11" indent={"firstLine":"640"}]
+质量管理模块：生产环节开展工序巡检、成品终检时，若检出不合格产品，操作人员可在系统内完整录入不良相关资料，涵盖不良产生工序、故障诱因、不良数量等关键内容。模块搭建起质量问题登记、审核、处置的全闭环管控体系，形成完整质量数据链路，便于后续产品溯源、质量问题根因分析与工艺优化改进。
+
+[P256 section=4 loc=171 align="center" widow=true]
+<empty/>
+
+[P257 section=4 loc=172 align="center" widow=true]
+<empty/>
+
+[P258 section=4 loc=173 style="13" indent={"firstLine":"640"}]
+图:质量模块
+
+[P259 section=4 loc=174 style="11" indent={"firstLine":"640"}]
+设备管理模块：车间人员开展设备日常润滑、点检、保养作业时，可通过现场终端、移动端实时填报作业记录，精准录入润滑点位、油脂型号加注量、点检项检查结果、保养执行内容等关键信息，系统自动生成设备维保作业工单并同步流转至设备管理模块。系统统一归档全部润滑、点检、保养作业档案，实时留存历次维保数据与设备工况信息，为制定周期性维保方案、落地设备预测性维护、规避突发性设备故障提供完整的数据支撑。
+
+[P260 section=4 loc=175 style="13" indent=@v5 spacing=@v16]
+<empty/>
+
+[P261 section=4 loc=176 style="13" indent=@v5 spacing=@v16]
+<empty/>
+
+[P262 section=4 loc=177 style="13" indent={"firstLine":"640"}]
+图:设备模块
+
+[P263 section=4 loc=178 style="11" indent={"firstLine":"640"}]
+采购管理模块：在排产过程中，系统自动结合库存分析原料是否可以支持成品排产，如果原料少于需求数量将自动生产采购订单，此采购订单将会直接关联到生产工单，实现自动分析全程追溯，又能减少库存积压、物料断料风险。
+
+[P264 section=4 loc=179 style="13" indent={"firstLine":"640"}]
+<empty/>
+
+[P265 section=4 loc=180 style="13" indent={"firstLine":"640"}]
+<empty/>
+
+[P266 section=4 loc=181 style="13" indent={"firstLine":"640"}]
+图:采购模块
+
+[P267 section=4 loc=182 style="13" indent={"firstLine":"640"}]
+<empty/>
+
+[P268 section=4 loc=183 style="13" indent={"firstLine":"640"}]
+<empty/>
+
+[P269 section=4 loc=184 style="11" indent={"firstLine":"640"}]
+仓储物流模块：系统接收物料到货提醒后，自动匹配对应入库单；货物到场后按设定标准执行来料质检，检验合格即可一键完成入库，实现来料检验流程标准化。实现物料入库、在库、领用出库全程可追溯，既能保障车间物料供给稳定均衡，又能实时精准更新库存数据，减少库存积压、物料断料两类风险，优化仓储整体运营效率。
+
+[P270 section=4 loc=185 style="11" indent={"firstLine":"640"}]
+图片：
+
+[P271 section=4 loc=186 align="center" widow=true special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"38","w:name":"OLE_LINK1"},"location":"/w:document/w:body/w:p[184]/w:bookmarkStart"}]]
+<empty/>
+
+[P272 section=4 loc=187 style="13" indent={"firstLine":"640"}]
+图:库存明细
+
+[P273 section=4 loc=188 align="center" widow=true]
+<empty/>
+
+[P274 section=4 loc=189 style="13" indent={"firstLine":"640"}]
+图:库存台账
+
+[P275 section=4 loc=190 align="center" widow=true]
+<empty/>
+
+[P276 section=4 loc=191 style="13" indent={"firstLine":"640"}]
+图:库存操作记录
+
+[P277 section=4 loc=193 indent={"firstLine":"641"} spacing=@v12]
+<empty/>
+
+[P278 section=4 loc=194 indent={"firstLine":"641"} spacing=@v12]
+（说明：对应勾选的实现了数据自动采集的业务环节，简要说明每个实现了数据自动采集业务环节所应用的信息系统、采集手段、采集设备。
+
+[P279 section=4 loc=195 indent={"firstLine":"641"} spacing=@v12]
+佐证材料：各环节数据自动采集设备照片或现场操作照片或系统截图。）
+
+[P280 section=4 loc=196 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P281 section=4 loc=197 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"39","w:name":"_Toc24633"},"location":"/w:document/w:body/w:p[194]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"40","w:name":"_Toc9228"},"location":"/w:document/w:body/w:p[194]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"41","w:name":"_Toc7805"},"location":"/w:document/w:body/w:p[194]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"39"},"location":"/w:document/w:body/w:p[194]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"40"},"location":"/w:document/w:body/w:p[194]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"41"},"location":"/w:document/w:body/w:p[194]/w:bookmarkEnd[3]"}]]
+3.1.3信息系统
+
+[P282 section=4 loc=198 align="left" indent=@v11 spacing=@v12]
+（多选）企业使用本地或云化部署的信息化服务，实现业务的数字化管理情况。
+
+[P283 section=4 loc=199 align="left" indent=@v11 spacing=@v12]
+□产品设计  □工艺设计  <symbol font='Wingdings 2' char='0052'>营销管理  □售后服务  
+
+[P284 section=4 loc=200 align="left" indent=@v15 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>计划排程  <symbol font='Wingdings 2' char='0052'>生产管控  <symbol font='Wingdings 2' char='0052'>质量管理  <symbol font='Wingdings 2' char='0052'>设备管理  
+
+[P285 section=4 loc=201 align="left" indent=@v11 spacing=@v12]
+□安全生产  □能耗管理  <symbol font='Wingdings 2' char='0052'>采购管理  <symbol font='Wingdings 2' char='0052'>仓储物流  
+
+[P286 section=4 loc=202 align="left" indent=@v11 spacing=@v12]
+□财务管理  □人力资源
+
+[P287 section=4 loc=203 indent={"firstLine":"640"} spacing=@v12]
+（具体数据）［ ］个业务环节，占比［ ］，实现［单个/多个（2个及以上）/绝大部分（大于80%）/全覆盖］业务环节覆盖
+
+[P288 section=4 loc=204 indent={"firstLine":"641"} spacing=@v12]
+（说明：企业已在本地或云化部署的信息化系统名称、品牌、版本及其覆盖的业务环节的清单。）
+
+[P289 section=4 loc=205 align="center" spacing={"after":"80"}]
+表2 信息系统清单
+
+[P290 section=4 table=3 row=1 cell=1 loc=206/1/1/2 align="center"]
+序号
+
+[P291 section=4 table=3 row=1 cell=2 loc=206/1/2/2 align="center"]
+系统名称&品牌
+
+[P292 section=4 table=3 row=1 cell=3 loc=206/1/3/2 align="center"]
+版本
+
+[P293 section=4 table=3 row=1 cell=4 loc=206/1/4/2 align="center"]
+启用模块
+
+[P294 section=4 table=3 row=1 cell=5 loc=206/1/5/2 align="center"]
+应用的业务环节
+
+[P295 section=4 table=3 row=2 cell=1 loc=206/2/1/2 align="center"]
+1
+
+[P296 section=4 table=3 row=2 cell=2 loc=206/2/2/2]
+精创智造运营管理平台（MES 系统）
+
+[P297 section=4 table=3 row=2 cell=3 loc=206/2/3/2 align="center"]
+V2.9.1（云端 SaaS）
+
+[P298 section=4 table=3 row=2 cell=4 loc=206/2/4/2]
+门户、组织架构、主数据、工艺管理、营销管理、计划管理、生产管理、质量管理、仓储管理、设备管理、能源管理、采购管理、BI 报表、AI 应用、决策支持、系统监控、系统工具等
+
+[P299 section=4 table=3 row=2 cell=5 loc=206/2/5/2]
+工艺设计、营销管理、计划排程、生产管控、仓储物流、设备管理、质量管理、采购管理、数据分析与决策支持
+
+[P300 section=4 loc=207 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P301 section=4 loc=208 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"42","w:name":"_Toc15537"},"location":"/w:document/w:body/w:p[204]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"43","w:name":"_Toc6372"},"location":"/w:document/w:body/w:p[204]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"44","w:name":"_Toc21112"},"location":"/w:document/w:body/w:p[204]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"42"},"location":"/w:document/w:body/w:p[204]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"43"},"location":"/w:document/w:body/w:p[204]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"44"},"location":"/w:document/w:body/w:p[204]/w:bookmarkEnd[3]"}]]
+3.1.4信息安全
+
+[P302 section=4 loc=209 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"45","w:name":"_Toc3889"},"location":"/w:document/w:body/w:p[205]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"46","w:name":"_Toc18674"},"location":"/w:document/w:body/w:p[205]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"47","w:name":"_Toc25645"},"location":"/w:document/w:body/w:p[205]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"45"},"location":"/w:document/w:body/w:p[205]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"46"},"location":"/w:document/w:body/w:p[205]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"47"},"location":"/w:document/w:body/w:p[205]/w:bookmarkEnd[3]"}]]
+3.1.4.1网络安全
+
+[P303 section=4 loc=210 align="left" indent=@v11 spacing=@v12]
+（多选）企业在保障网络安全方面采取的举措。
+
+[P304 section=4 loc=211 align="left" indent=@v11 spacing=@v12]
+□无
+
+[P305 section=4 loc=212 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>建立了网络安全管理制度
+
+[P306 section=4 loc=213 align="left" indent=@v11 spacing=@v12]
+□使用了网络安全产品及服务（如防火墙、网络分区、入侵检测、身份认证等）
+
+[P307 section=4 loc=214 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>自行或委托专业评估机构实施网络安全风险评估
+
+[P308 section=4 loc=215 align="left" indent=@v11 spacing=@v12]
+□建立网络边界安全访问控制能力，及网络关键节点入侵检测和恶意代码检测能力
+
+[P309 section=4 loc=216 indent={"firstLine":"641"} spacing=@v12]
+（说明：简要介绍企业网络安全建设总体情况，包括发布实施的相关制度，应用的安全技术、部署应用的网络安全软硬件产品、是否自行或委托专业评估机构实施网络安全风险评估等。
+
+[P310 section=4 loc=217 indent={"firstLine":"641"} spacing=@v12]
+佐证材料：
+
+[P311 section=4 loc=218 spacing=@v12 numbering=@v17 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"48","w:name":"_Hlk193804810"},"location":"/w:document/w:body/w:p[214]/w:bookmarkStart"}]]
+已发布的网络安全相关制度全文正式文本材料，清晰的照片或扫描件；
+
+[P312 section=4 loc=219 spacing=@v12 numbering=@v17]
+相关制度发布证明，如：OA系统中制度发布的记录等；
+
+[P313 section=4 loc=220 spacing=@v12 numbering=@v17]
+企业应用的工业级网络安全软硬件产品，如防火墙、隔离网闸、入侵检测、身份认证等，设备照片、相关系统截图或购买凭证等；
+
+[P314 section=4 loc=221 spacing=@v12 numbering=@v17]
+网络安全风险评估报告或网络安全等级保护测评报告扫描件。）
+
+[P315 section=4 loc=223 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P316 section=4 loc=224 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"49","w:name":"_Toc32019"},"location":"/w:document/w:body/w:p[219]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"50","w:name":"_Toc10642"},"location":"/w:document/w:body/w:p[219]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"51","w:name":"_Toc2439"},"location":"/w:document/w:body/w:p[219]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"49"},"location":"/w:document/w:body/w:p[219]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"50"},"location":"/w:document/w:body/w:p[219]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"51"},"location":"/w:document/w:body/w:p[219]/w:bookmarkEnd[3]"}]]
+3.1.4.2数据安全
+
+[P317 section=4 loc=225 align="left" indent=@v11 spacing=@v12]
+（多选）企业在保障数据安全方面采取的举措。
+
+[P318 section=4 loc=226 align="left" indent=@v11 spacing=@v12]
+□无
+
+[P319 section=4 loc=227 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>建立了数据安全管理制度
+
+[P320 section=4 loc=228 align="left" indent=@v11 spacing=@v12]
+□使用了数据安全产品及服务（如数据加密、数据备份与恢复、数据脱敏、数据分级分类保护等）
+
+[P321 section=4 loc=229 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>自行或委托专业评估机构实施数据安全风险评估
+
+[P322 section=4 loc=230 align="left" indent=@v11 spacing=@v12]
+□建立数据台账（类型、用途、数量、数据源单位、使用单位等），定期开展数据安全保障能力核验
+
+[P323 section=4 loc=231 indent={"firstLine":"640"} spacing=@v12]
+（说明：简要介绍企业数据安全建设总体情况，包括发布实施的相关制度、应用的安全技术、部署应用的数据安全软硬件产品，是否开展数据安全风险评估等。
+
+[P324 section=4 loc=232 spacing=@v12 numbering=@v17]
+已发布的数据安全相关制度全文照片/扫描件；
+
+[P325 section=4 loc=233 spacing=@v12 numbering=@v17]
+相关制度发布证明，如：OA系统中制度发布的记录等；
+
+[P326 section=4 loc=234 spacing=@v12 numbering=@v17]
+数据安全相关系统截图或购买凭证（如数据加密、数据备份与恢复、数据脱敏、数据分级分类保护等）;
+
+[P327 section=4 loc=235 spacing=@v12 numbering=@v17]
+数据安全等级评估报告；
+
+[P328 section=4 loc=236 spacing=@v12 numbering=@v17]
+企业数据台账（含数据类型、用途、数量、数据源单位、使用单位等）;
+
+[P329 section=4 loc=237 spacing=@v12 numbering=@v17]
+定期开展数据安全保障能力核验的报告，不少于2份。）
+
+[P330 section=4 loc=238 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P331 section=4 loc=239 style="3" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"52","w:name":"_Toc8135"},"location":"/w:document/w:body/w:p[234]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"53","w:name":"_Toc23669"},"location":"/w:document/w:body/w:p[234]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"54","w:name":"_Toc12097"},"location":"/w:document/w:body/w:p[234]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"52"},"location":"/w:document/w:body/w:p[234]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"53"},"location":"/w:document/w:body/w:p[234]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"54"},"location":"/w:document/w:body/w:p[234]/w:bookmarkEnd[3]"}]]
+3.2数字化管理
+
+[P332 section=4 loc=240 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"55","w:name":"_Toc13903"},"location":"/w:document/w:body/w:p[235]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"56","w:name":"_Toc16497"},"location":"/w:document/w:body/w:p[235]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"57","w:name":"_Toc17324"},"location":"/w:document/w:body/w:p[235]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"55"},"location":"/w:document/w:body/w:p[235]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"56"},"location":"/w:document/w:body/w:p[235]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"57"},"location":"/w:document/w:body/w:p[235]/w:bookmarkEnd[3]"}]]
+3.2.1规划管理
+
+[P333 section=4 loc=241 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"58","w:name":"_Toc1046"},"location":"/w:document/w:body/w:p[236]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"59","w:name":"_Toc21472"},"location":"/w:document/w:body/w:p[236]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"60","w:name":"_Toc25167"},"location":"/w:document/w:body/w:p[236]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"58"},"location":"/w:document/w:body/w:p[236]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"59"},"location":"/w:document/w:body/w:p[236]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"60"},"location":"/w:document/w:body/w:p[236]/w:bookmarkEnd[3]"}]]
+3.2.1.1规划实施
+
+[P334 section=4 loc=242 align="left" indent=@v11 spacing=@v12]
+（单选）企业对数字化的认识与执行水平情况。
+
+[P335 section=4 loc=243 align="left" indent=@v11 spacing=@v12]
+□无
+
+[P336 section=4 loc=244 align="left" indent=@v11 spacing=@v12]
+□已经主动了解数字化相关内容
+
+[P337 section=4 loc=245 align="left" indent=@v11 spacing=@v12]
+□已经制定实施数字化的规划、计划及保障措施等
+
+[P338 section=4 loc=246 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>已经着手开始进行单点或多点的数字化改造
+
+[P339 section=4 loc=247 align="left" indent=@v11 spacing=@v12]
+□已经通过数字化手段实现业务模式、管理决策方式的改变并取得成效
+
+[P340 section=4 loc=248 align="left" indent=@v11 spacing=@v12]
+□定期组织员工去数字化建设成效较好的同行业公司参 观交流，增强数字化转型意识
+
+[P341 section=4 loc=249 indent={"firstLine":"641"} spacing=@v12]
+（说明：对应勾选的内容，说明企业的认识和执行水平。如：企业勾选“已经通过数字化手段实现业务模式、管理决策方式的改变并取得成效”，则应该说明企业业务模式、管理决策方式的变革情况，以及取得的成效，并附相关佐证材料。）
+
+[P342 section=4 loc=250 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P343 section=4 loc=251 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"61","w:name":"_Toc23863"},"location":"/w:document/w:body/w:p[246]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"62","w:name":"_Toc4070"},"location":"/w:document/w:body/w:p[246]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"63","w:name":"_Toc31165"},"location":"/w:document/w:body/w:p[246]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"61"},"location":"/w:document/w:body/w:p[246]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"62"},"location":"/w:document/w:body/w:p[246]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"63"},"location":"/w:document/w:body/w:p[246]/w:bookmarkEnd[3]"}]]
+3.2.1.2管理机制
+
+[P344 section=4 loc=252 align="left" indent=@v11 spacing=@v12]
+（多选）企业数字化管理制度的建立情况。
+
+[P345 section=4 loc=253 align="left" indent=@v11 spacing=@v12]
+□无
+
+[P346 section=4 loc=254 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>建立数字化转型实施工作流程
+
+[P347 section=4 loc=255 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>建立信息系统建设及运营管理制度
+
+[P348 section=4 loc=256 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>建立数据资源管理制度
+
+[P349 section=4 loc=257 align="left" indent=@v11 spacing=@v12]
+□建立与数字化融合的科研、业务、产品等方面的创新激励制度
+
+[P350 section=4 loc=258 indent={"firstLine":"480"} spacing=@v12]
+（说明：简要介绍企业相关管理制度发布实施情况。
+
+[P351 section=4 loc=259 indent={"left":"640"} spacing=@v12]
+佐证材料：
+
+[P352 section=4 loc=260 spacing=@v12 numbering=@v17]
+数字化转型实施工作流程及相关制度正式文本材料全文照片/扫描件，内容需清晰可读；
+
+[P353 section=4 loc=261 spacing=@v12 numbering=@v17]
+信息系统建设及运营制度正式文本材料全文照片/扫描件，以及制度发布的证明；
+
+[P354 section=4 loc=262 spacing=@v12 numbering=@v17]
+数据资源管理制度正式文本材料，以及制度发布的证明；
+
+[P355 section=4 loc=263 spacing=@v12 numbering=@v17]
+与数字化融合的科研、业务、产品等方面的创新激励制度相关正式文本材料照片/扫描件，以及制度发布的证明。）
+
+[P356 section=4 loc=264 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P357 section=4 loc=265 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"64","w:name":"_Toc9338"},"location":"/w:document/w:body/w:p[260]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"65","w:name":"_Toc7005"},"location":"/w:document/w:body/w:p[260]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"66","w:name":"_Toc18100"},"location":"/w:document/w:body/w:p[260]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"64"},"location":"/w:document/w:body/w:p[260]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"65"},"location":"/w:document/w:body/w:p[260]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"66"},"location":"/w:document/w:body/w:p[260]/w:bookmarkEnd[3]"}]]
+3.2.2要素保障
+
+[P358 section=4 loc=266 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"67","w:name":"_Toc22748"},"location":"/w:document/w:body/w:p[261]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"68","w:name":"_Toc27154"},"location":"/w:document/w:body/w:p[261]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"69","w:name":"_Toc14030"},"location":"/w:document/w:body/w:p[261]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"67"},"location":"/w:document/w:body/w:p[261]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"68"},"location":"/w:document/w:body/w:p[261]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"69"},"location":"/w:document/w:body/w:p[261]/w:bookmarkEnd[3]"}]]
+3.2.2.1人才建设
+
+[P359 section=4 loc=267 align="left" indent=@v11 spacing=@v12]
+（多选）企业在数字化人才建设方面采取的举措。
+
+[P360 section=4 loc=268 align="left" indent=@v11 spacing=@v12]
+□无
+
+[P361 section=4 loc=269 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>配备专职/兼职的数字化人才
+
+[P362 section=4 loc=270 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>设置专门的数字化岗位/部门
+
+[P363 section=4 loc=271 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>定期对员工开展数字化方面培训
+
+[P364 section=4 loc=272 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>有明确的数字化人才绩效及薪酬管理
+
+[P365 section=4 loc=273 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>有明确的数字化人才梯度培育机制
+
+[P366 section=4 loc=274 indent={"firstLine":"480"} spacing=@v12]
+（说明：简要介绍企业数字化工作专职部门、专职岗位、专兼职人才配置情况，以及面向员工的数字化培训开展情况；企业数字化人才管理和培育制度发布和实施情况。
+
+[P367 section=4 loc=275 indent={"left":"640"} spacing=@v12]
+佐证材料：
+
+[P368 section=4 loc=276 spacing=@v12 numbering=@v18]
+OA或其他办公系统中企业组织架构截图；
+
+[P369 section=4 loc=277 spacing=@v12 numbering=@v18]
+OA或其他办公系统中数字化人员基本信息截图；
+
+[P370 section=4 loc=278 spacing=@v12 numbering=@v18]
+兼职数字化人员的劳动协议或其他关系证明材料；
+
+[P371 section=4 loc=279 spacing=@v12 numbering=@v18]
+数字化岗位、部门相关职责说明正式文件或系统截图；
+
+[P372 section=4 loc=280 spacing=@v12 numbering=@v18]
+定期开展培训的证明材料，包括上一年度企业员工培训计划及其执行情况证明材料，如：培训照片、签到表或考核记录等；
+
+[P373 section=4 loc=281 spacing=@v12 numbering=@v18]
+数字化人才绩效及薪酬管理制度正式文件及其发布证明；
+
+[P374 section=4 loc=282 spacing=@v12 numbering=@v18]
+数字化人才培育机制相关制度正式文件及其发布证明。）
+
+[P375 section=4 loc=283 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P376 section=4 loc=284 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"70","w:name":"_Toc22232"},"location":"/w:document/w:body/w:p[279]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"71","w:name":"_Toc28477"},"location":"/w:document/w:body/w:p[279]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"72","w:name":"_Toc23451"},"location":"/w:document/w:body/w:p[279]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"70"},"location":"/w:document/w:body/w:p[279]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"71"},"location":"/w:document/w:body/w:p[279]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"72"},"location":"/w:document/w:body/w:p[279]/w:bookmarkEnd[3]"}]]
+3.2.2.2资金保障
+
+[P377 section=4 loc=285 align="left" indent=@v11 spacing=@v12]
+（单选）企业近三年平均数字化投入总额占营业额的平均比例（企业成立不满三年按照实际成立时长计算年均投入）。
+
+[P378 section=4 loc=286 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'> [0%～10%]
+
+[P379 section=4 loc=287 align="left" indent=@v11 spacing=@v12]
+□(10%,20%]
+
+[P380 section=4 loc=288 align="left" indent=@v11 spacing=@v12]
+□(20%,40%]
+
+[P381 section=4 loc=289 align="left" indent=@v11 spacing=@v12]
+□(40%,60%]
+
+[P382 section=4 loc=290 align="left" indent=@v11 spacing=@v12]
+□(60%,100%]
+
+[P383 section=4 loc=291 align="left" indent=@v11 spacing=@v12 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"73","w:name":"OLE_LINK2"},"location":"/w:document/w:body/w:p[286]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"73"},"location":"/w:document/w:body/w:p[286]/w:bookmarkEnd"}]]
+企业近三年平均数字化投入总额［14.23］万元，近三年营业额［7296.71］万，占比［0.20］
+
+[P384 section=4 loc=292 indent={"left":"640"} spacing=@v12]
+佐证材料：
+
+[P385 section=4 loc=293 style="11" indent={"firstLine":"640"}]
+企业三年平均数字化投入总额占营业额的分析：
+
+[P386 section=4 loc=294 style="11" indent={"firstLine":"640"}]
+2024年数字化投入总额0万元；2024年营业总收入91,307,533.91元；
+
+[P387 section=4 loc=295 style="11" indent={"firstLine":"640"}]
+2025年数字化投入总额0万元；2025年营业总收入57,673,320.63元；
+
+[P388 section=4 loc=296 style="11" indent={"firstLine":"640"}]
+2026年1-10月数字化投入总额42.7万元；2026年1-10月营业总收入69,920,366.40元；
+
+[P389 section=4 loc=297 style="11" indent={"firstLine":"640"} special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"74","w:name":"OLE_LINK5"},"location":"/w:document/w:body/w:p[292]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"74"},"location":"/w:document/w:body/w:p[292]/w:bookmarkEnd"}]]
+2026年营业收入按照1-6月营业收入为标准据推算，企业近三年营收平均为（91,307,533.91+7,673,320.63+69,920,366.40）÷ 3 ≈ 7296.71万元，企业近三年的平均数字化投入为42.7 ÷ 3 ≈14.23万元，占比14.23 ÷7296.71 ≈ 0.20%，满足在0%至10%之间。
+
+[P390 section=4 loc=298 style="11" indent={"firstLine":"640"} spacing=@v16]
+企业近三年平均数字化投入总额占营业额的0%-10%。
+
+[P391 section=4 loc=299 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P392 section=4 loc=300 style="3" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"75","w:name":"_Toc16489"},"location":"/w:document/w:body/w:p[295]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"76","w:name":"_Toc6963"},"location":"/w:document/w:body/w:p[295]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"77","w:name":"_Toc8361"},"location":"/w:document/w:body/w:p[295]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"75"},"location":"/w:document/w:body/w:p[295]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"76"},"location":"/w:document/w:body/w:p[295]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"77"},"location":"/w:document/w:body/w:p[295]/w:bookmarkEnd[3]"}]]
+3.3数字化成效
+
+[P393 section=4 loc=301 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"78","w:name":"_Toc24428"},"location":"/w:document/w:body/w:p[296]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"79","w:name":"_Toc30806"},"location":"/w:document/w:body/w:p[296]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"80","w:name":"_Toc22595"},"location":"/w:document/w:body/w:p[296]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"78"},"location":"/w:document/w:body/w:p[296]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"79"},"location":"/w:document/w:body/w:p[296]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"80"},"location":"/w:document/w:body/w:p[296]/w:bookmarkEnd[3]"}]]
+3.3.1绿色低碳
+
+[P394 section=4 loc=302 align="left" indent=@v11 spacing=@v12]
+（单选）企业数字化改造后每百元营业收入中综合能源消费量相比于改造前的变化情况。
+
+[P395 section=4 loc=303 align="left" indent=@v11 spacing=@v12]
+□增加
+
+[P396 section=4 loc=304 align="left" indent=@v11 spacing=@v12]
+□持平
+
+[P397 section=4 loc=305 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>降低
+
+[P398 section=4 loc=306 align="left" indent=@v11 spacing=@v12]
+企业［2026年7月至8月 ］（改造前）综合能源消费量为［18.59］吨标准煤，每百元营业收入中综合能源消费量［0.0000963］吨标准煤
+
+[P399 section=4 loc=307 align="left" indent=@v11 spacing=@v12]
+企业［2026年9月至10月 ］（改造后）综合能源消费量为［4.65］吨标准煤，每百元营业收入中综合能源消费量［0.0000605］吨标准煤
+
+[P400 section=4 loc=308 indent={"left":"640"} spacing=@v12]
+佐证材料：
+
+[P401 section=4 loc=309 style="11" indent={"firstLine":"640"}]
+2024年营业总收入为91,307,533.91元，2025营业总收入为57,673,320.63元。2024年综合能源消费量为160.59吨标煤。2025年综合能源消费量为139.50吨标煤。
+
+[P402 section=4 loc=310 style="11" indent={"firstLine":"640"} special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"81","w:name":"OLE_LINK3"},"location":"/w:document/w:body/w:p[305]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"81"},"location":"/w:document/w:body/w:p[305]/w:bookmarkEnd"}]]
+每百元营业收入综合能源消费量（吨标准煤/百元）=（综合能源消费量÷营业收入）×100。
+
+[P403 section=4 loc=311 style="11" indent={"firstLine":"640"}]
+2024年企业每百元营业收入中综合能源消费量=（160.59 ÷ 91,307,533.91 × 100）= 0.00017588吨标准煤/百元。
+
+[P404 section=4 loc=312 style="11" indent={"firstLine":"640"}]
+2025年企业每百元营业收入中综合能源消费量=（139.50 ÷ 57,673,320.63 × 100）= 0.00024188吨标准煤/百元。
+
+[P405 section=4 loc=313 style="11" indent={"firstLine":"640"}]
+2024年企业每百元营业收入中综合能源消费量0.00017588吨标准煤/百元；2025年企业每百元营业收入中综合能源消费量0.00024188吨标准煤/百元。 
+
+[P406 section=4 loc=314 style="11" indent={"firstLine":"640"}]
+经统计分析企业改造后每百元营业收入中综合能源消费量相比于改造前变化情况为降低。
+
+[P407 section=4 loc=315 style="13" indent={"firstLine":"640"}]
+综合能源消耗量
+
+[P408 section=4 table=4 row=1 cell=1 loc=316/1/1/2 style="11" indent=@v5]
+序号
+
+[P409 section=4 table=4 row=1 cell=2 loc=316/1/2/2 style="11"]
+时间
+
+[P410 section=4 table=4 row=1 cell=3 loc=316/1/3/2 style="11" indent=@v5]
+每百元营业收入中综合能源消费量（吨标煤）
+
+[P411 section=4 table=4 row=1 cell=4 loc=316/1/4/2 style="11"]
+变化情况
+
+[P412 section=4 table=4 row=2 cell=1 loc=316/2/1/2 style="11"]
+1
+
+[P413 section=4 table=4 row=2 cell=2 loc=316/2/2/2 style="11" indent=@v5]
+2024年
+
+[P414 section=4 table=4 row=2 cell=3 loc=316/2/3/2 style="11"]
+0. 00017588
+
+[P415 section=4 table=4 row=2 cell=4 loc=316/2/4/2 style="11" indent=@v5]
+改造后相比改造前增加
+
+[P416 section=4 table=4 row=3 cell=1 loc=316/3/1/2 style="11"]
+2
+
+[P417 section=4 table=4 row=3 cell=2 loc=316/3/2/2 style="11" indent=@v5]
+2025年
+
+[P418 section=4 table=4 row=3 cell=3 loc=316/3/3/2 style="11"]
+0. 00024188
+
+[P419 section=4 table=4 row=3 cell=4 loc=316/3/4/2 style="11"]
+<empty/>
+
+[P420 section=4 loc=317 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[311]/w:r/w:drawing"}]]
+<empty/>
+
+[P421 section=4 loc=318 align="center" indent={"firstLine":"480"}]
+2024年能源购进、消费与库存
+
+[P422 section=4 loc=319 align="center" indent={"firstLine":"480"} special=[{"tag":"w:drawing","location":"/w:document/w:body/w:p[313]/w:r[1]/w:drawing"}]]
+2025年能源购进、消费与库存
+
+[P423 section=4 loc=320]
+<empty/>
+
+[P424 section=4 loc=321 indent={"firstLine":"480"} spacing=@v12]
+（佐证材料：
+
+[P425 section=4 loc=322 spacing=@v12 numbering=@v19]
+企业上年和前一年《能源购进、消费与库存》(205-1表）
+
+[P426 section=4 loc=323 spacing=@v12 numbering=@v19]
+企业上年度财务审计报告，如暂无审计报告，则提供加盖企业公章的财务报表（直接显示企业年度营业收入、营业成本数据）；
+
+[P427 section=4 loc=324 spacing=@v12 numbering=@v19]
+企业前一年财务审计报告；）
+
+[P428 section=4 loc=325 indent={"left":"977"} spacing={"before":"36","line":"560","lineRule":"exact"}]
+<empty/>
+
+[P429 section=4 loc=326 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"82","w:name":"_Toc1273"},"location":"/w:document/w:body/w:p[320]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"83","w:name":"_Toc4256"},"location":"/w:document/w:body/w:p[320]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"84","w:name":"_Toc17473"},"location":"/w:document/w:body/w:p[320]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"82"},"location":"/w:document/w:body/w:p[320]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"83"},"location":"/w:document/w:body/w:p[320]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"84"},"location":"/w:document/w:body/w:p[320]/w:bookmarkEnd[3]"}]]
+3.3.2产品质量
+
+[P430 section=4 loc=327 align="left" indent=@v11 spacing=@v12]
+（单选）企业数字化改造后月均产品合格率相比于改造前的变化情况。
+
+[P431 section=4 loc=328 align="left" indent=@v11 spacing=@v12]
+□降低
+
+[P432 section=4 loc=329 align="left" indent=@v11 spacing=@v12]
+□持平
+
+[P433 section=4 loc=330 align="left" indent=@v11 spacing=@v12]
+□增加
+
+[P434 section=4 loc=331 align="left" indent=@v11 spacing=@v12]
+企业［XX年X月X日］至［XX年X月X日］（改造前）产品月度合格率为［ ］
+
+[P435 section=4 loc=332 align="left" indent=@v11 spacing=@v12]
+企业［XX年X月X日］至［XX年X月X日］（改造后）产品月度合格率为［ ］
+
+[P436 section=4 loc=333 indent={"firstLine":"480"} spacing=@v12]
+（说明：明确说明企业数字化改造实施完成时间（年月），并提供改造前和改造后主要产品月度合格率统计数据并计算月均合格率。需至少提供改造前6个月和改造后3个月的月度合格率数据。）
+
+[P437 section=4 loc=334 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P438 section=4 loc=335 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"85","w:name":"_Toc28097"},"location":"/w:document/w:body/w:p[329]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"86","w:name":"_Toc7683"},"location":"/w:document/w:body/w:p[329]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"87","w:name":"_Toc4780"},"location":"/w:document/w:body/w:p[329]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"85"},"location":"/w:document/w:body/w:p[329]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"86"},"location":"/w:document/w:body/w:p[329]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"87"},"location":"/w:document/w:body/w:p[329]/w:bookmarkEnd[3]"}]]
+3.3.3市场效益
+
+[P439 section=4 loc=336 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"88","w:name":"_Toc16775"},"location":"/w:document/w:body/w:p[330]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"89","w:name":"_Toc6287"},"location":"/w:document/w:body/w:p[330]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"90","w:name":"_Toc15465"},"location":"/w:document/w:body/w:p[330]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"88"},"location":"/w:document/w:body/w:p[330]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"89"},"location":"/w:document/w:body/w:p[330]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"90"},"location":"/w:document/w:body/w:p[330]/w:bookmarkEnd[3]"}]]
+3.3.3.1市场表现
+
+[P440 section=4 loc=337 align="left" indent=@v11 spacing=@v12]
+（单选）企业近两年员工人数、营业收入，计算上年度人均营业收入相比于前年变化情况。
+
+[P441 section=4 loc=338 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>降低
+
+[P442 section=4 loc=339 align="left" indent=@v11 spacing=@v12]
+□持平
+
+[P443 section=4 loc=340 align="left" indent=@v11 spacing=@v12]
+□增加
+
+[P444 section=4 loc=341 align="left" indent=@v11 spacing=@v12 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"91","w:name":"OLE_LINK12"},"location":"/w:document/w:body/w:p[335]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"91"},"location":"/w:document/w:body/w:p[335]/w:bookmarkEnd"}]]
+企业［如：2025年 ］（上年）员工人数为［16］人，营业收入为［5767.33］万元，人均营收［3604581.25］元
+
+[P445 section=4 loc=342 align="left" indent=@v11 spacing=@v12 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"92","w:name":"OLE_LINK13"},"location":"/w:document/w:body/w:p[336]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"92"},"location":"/w:document/w:body/w:p[336]/w:bookmarkEnd"}]]
+企业［如：2024年 ］（前年）员工人数为［18］人，营业收入为［9130.75］万元，人均营收［5072638.89］元
+
+[P446 section=4 loc=343 indent={"left":"640"} spacing=@v12]
+佐证材料：
+
+[P447 section=4 loc=344 style="11" indent={"firstLine":"640"}]
+2024年度企业营业收入为9130.75万元，2024年度的企业的总人数为18人，经计算企业上年度人均约为9130.75 ÷ 18 × 10000 = 5072638.89元;
+
+[P448 section=4 loc=345 style="11" indent={"firstLine":"640"}]
+2025年度企业营业收入为5767.33万元，2025年度企业的总人数为16人，经计算企业上年度人均约为5767.33 ÷ 16 × 10000 = 3604581.25元；
+
+[P449 section=4 loc=346 style="11" indent={"firstLine":"640"}]
+综上所述：企业上年度人均营业收入相比于前年变化情况为降低。
+
+[P450 section=4 loc=347 style="a0"]
+<empty/>
+
+[P451 section=4 loc=348 indent={"firstLine":"480"} spacing=@v12]
+（佐证材料：
+
+[P452 section=4 loc=349 spacing=@v12 numbering=@v20]
+企业上年全部员工总数的证明材料，如企业社保缴纳证明、《从业人员及工资总额》（102-1表）、商业保险购买证明、劳务工资发放证明等任意一份；
+
+[P453 section=4 loc=350 spacing=@v12 numbering=@v20]
+企业前一年全部员工总数的证明材料，如企业社保缴纳证明、《从业人员及工资总额》（102-1表）、商业保险购买证明、劳务工资发放证明等任意一份；）
+
+[P454 section=4 loc=351 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P455 section=4 loc=352 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"93","w:name":"_Toc23458"},"location":"/w:document/w:body/w:p[346]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"94","w:name":"_Toc10242"},"location":"/w:document/w:body/w:p[346]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"95","w:name":"_Toc29951"},"location":"/w:document/w:body/w:p[346]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"93"},"location":"/w:document/w:body/w:p[346]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"94"},"location":"/w:document/w:body/w:p[346]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"95"},"location":"/w:document/w:body/w:p[346]/w:bookmarkEnd[3]"}]]
+3.3.3.2价值效益
+
+[P456 section=4 loc=353 align="left" indent=@v11 spacing=@v12]
+（单选）企业上年度近两年成本，计算每百元营业收入中的成本相比于前年变化情况。
+
+[P457 section=4 loc=354 align="left" indent=@v11 spacing=@v12]
+□降低
+
+[P458 section=4 loc=355 align="left" indent=@v11 spacing=@v12]
+□持平
+
+[P459 section=4 loc=356 align="left" indent=@v11 spacing=@v12]
+<symbol font='Wingdings 2' char='0052'>增加
+
+[P460 section=4 loc=357 align="left" indent=@v11 spacing=@v12]
+企业［如：2025年 ］（上年）营业成本为［5674.45］万元，百元成本［97.30］元
+
+[P461 section=4 loc=358 align="left" indent=@v11 spacing=@v12]
+企业［如：2024年 ］（前年）营业成本为［8884.01］万元，百元成本［98.39］元
+
+[P462 section=4 loc=359 indent={"left":"640"} spacing=@v12]
+佐证材料：
+
+[P463 section=4 loc=360 style="11" indent={"firstLine":"640"}]
+企业24年度营业总成本为8884.01万元，年度营业收入为9130.75万元，则每百元营业收入中的成本为：
+
+[P464 section=4 loc=361 style="11" indent={"firstLine":"640"}]
+8884.01 ÷ 9130.75 × 100 ≈ 97.30 元 / 百元。
+
+[P465 section=4 loc=362 style="11" indent={"firstLine":"640"}]
+企业25年度营业总成本为5674.45万元，年度营业收入为5767.33万元，则每百元营业收入中的成本为：
+
+[P466 section=4 loc=363 style="11" indent={"firstLine":"640"}]
+5674.45 ÷ 5767.33 × 100 ≈ 98.39 元 / 百元。
+
+[P467 section=4 loc=364 style="11" indent={"firstLine":"640"}]
+综上所述：企业上年度每百元营业收入中的成本与前年相比增加。
+
+[P468 section=4 loc=365 style="a0"]
+<empty/>
+
+[P469 section=4 loc=366 style="3" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"96","w:name":"_Toc27305"},"location":"/w:document/w:body/w:p[360]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"97","w:name":"_Toc22106"},"location":"/w:document/w:body/w:p[360]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"98","w:name":"_Toc7892"},"location":"/w:document/w:body/w:p[360]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"96"},"location":"/w:document/w:body/w:p[360]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"97"},"location":"/w:document/w:body/w:p[360]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"98"},"location":"/w:document/w:body/w:p[360]/w:bookmarkEnd[3]"}]]
+3.4数字化经营
+
+[P470 section=4 loc=367 align="left" indent=@v11 spacing=@v12]
+数字化经营应用场景相应等级的判定，应在完全满足低级场景的所有基本要求之后，方可进阶至更高一级场景的判定。
+
+[P471 section=4 loc=368 indent={"firstLine":"480"} spacing=@v12 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"99","w:name":"_Hlk193814037"},"location":"/w:document/w:body/w:p[362]/w:bookmarkStart"}]]
+（说明：根据企业已实现的场景等级要求，文字说明满足情况，并附上系统各相关功能页面截图、员工现场操作/执行照片等证明材料。
+
+[P472 section=4 loc=369 indent={"firstLine":"480"} spacing=@v12]
+是本次合同改造的场景，在后面小括号中备注。例如合同中有生产计划，（本次改造-产品设计），不在本次合同改造范围的，就不备注
+
+[P473 section=4 loc=370 indent={"firstLine":"480"} spacing=@v12 special=[{"tag":"w:bookmarkEnd","attrs":{"w:id":"99"},"location":"/w:document/w:body/w:p[364]/w:bookmarkEnd"}]]
+注：本章节内的小标题不能删除，如企业不涉及该场景，请在标题下的正文部分写“无”。）
+
+[P474 section=4 loc=371 indent={"firstLine":"640"} spacing=@v12]
+<empty/>
+
+[P475 section=4 loc=372 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"100","w:name":"_Toc8922"},"location":"/w:document/w:body/w:p[366]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"101","w:name":"_Toc17633"},"location":"/w:document/w:body/w:p[366]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"102","w:name":"_Toc5118"},"location":"/w:document/w:body/w:p[366]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"100"},"location":"/w:document/w:body/w:p[366]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"101"},"location":"/w:document/w:body/w:p[366]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"102"},"location":"/w:document/w:body/w:p[366]/w:bookmarkEnd[3]"}]]
+3.4.1产品生命周期数字化
+
+[P476 section=4 loc=373 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"103","w:name":"_Toc5476"},"location":"/w:document/w:body/w:p[367]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"104","w:name":"_Toc27865"},"location":"/w:document/w:body/w:p[367]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"105","w:name":"_Toc610"},"location":"/w:document/w:body/w:p[367]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"103"},"location":"/w:document/w:body/w:p[367]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"104"},"location":"/w:document/w:body/w:p[367]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"105"},"location":"/w:document/w:body/w:p[367]/w:bookmarkEnd[3]"}]]
+3.4.1.1产品设计*（本次改造-产品设计）
+
+[P477 section=4 loc=374 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P478 section=4 loc=375 align="left" indent=@v11 spacing=@v12]
+无
+
+[P479 section=4 loc=376 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P480 section=4 loc=377 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"106","w:name":"_Toc30823"},"location":"/w:document/w:body/w:p[371]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"107","w:name":"_Toc7007"},"location":"/w:document/w:body/w:p[371]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"108","w:name":"_Toc3412"},"location":"/w:document/w:body/w:p[371]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"106"},"location":"/w:document/w:body/w:p[371]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"107"},"location":"/w:document/w:body/w:p[371]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"108"},"location":"/w:document/w:body/w:p[371]/w:bookmarkEnd[3]"}]]
+3.4.1.2工艺设计（本次改造-工艺设计）
+
+[P481 section=4 loc=378 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P482 section=4 loc=379 style="11" indent={"firstLine":"640"}]
+企业引入生产管理系统，将工艺方案、工艺流程、工艺文件、制造BOM等核心工艺工作纳入一体化数字化管理，推动全流程标准化、规范化落地。工艺人员可在系统中快速完成工艺排布，并将成型工艺路线与产品精准绑定；生产环节将严格按照固化工艺执行，一线员工可在各工序便捷完成线上报工。同时，系统内完善的制造BOM可直接对接领料环节，自动依据物料结构生成出库单据，既提升物料领用的精准度与效率，也全面保障现场生产平稳有序开展。
+
+[P483 section=4 loc=380 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P484 section=4 loc=381 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"109","w:name":"_Toc22845"},"location":"/w:document/w:body/w:p[375]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"110","w:name":"_Toc15407"},"location":"/w:document/w:body/w:p[375]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"111","w:name":"_Toc27217"},"location":"/w:document/w:body/w:p[375]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"109"},"location":"/w:document/w:body/w:p[375]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"110"},"location":"/w:document/w:body/w:p[375]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"111"},"location":"/w:document/w:body/w:p[375]/w:bookmarkEnd[3]"}]]
+3.4.1.3营销管理*（本次改造-营销管理）
+
+[P485 section=4 loc=382 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P486 section=4 loc=383 style="11" indent={"firstLine":"640"}]
+营销管理标准化销售核心流程，将销售订单信息等核心业务流程实现标准化管控。记录详细订单信息。销售订单可对接生产模块，驱动后续生产安排，方便计划人员快速排产，打通从接单到投产的高效联动协同。实现营销业务与其他核心环节的一体化衔接与数据互通。
+
+[P487 section=4 loc=384 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P488 section=4 loc=385 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"112","w:name":"_Toc9539"},"location":"/w:document/w:body/w:p[379]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"113","w:name":"_Toc5201"},"location":"/w:document/w:body/w:p[379]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"114","w:name":"_Toc16719"},"location":"/w:document/w:body/w:p[379]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"112"},"location":"/w:document/w:body/w:p[379]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"113"},"location":"/w:document/w:body/w:p[379]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"114"},"location":"/w:document/w:body/w:p[379]/w:bookmarkEnd[3]"}]]
+3.4.1.4售后服务
+
+[P489 section=4 loc=386 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P490 section=4 loc=387 align="left" indent=@v11 spacing=@v12]
+无
+
+[P491 section=4 loc=388 style="a0"]
+<empty/>
+
+[P492 section=4 loc=389 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"115","w:name":"_Toc9130"},"location":"/w:document/w:body/w:p[383]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"116","w:name":"_Toc31779"},"location":"/w:document/w:body/w:p[383]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"117","w:name":"_Toc19072"},"location":"/w:document/w:body/w:p[383]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"115"},"location":"/w:document/w:body/w:p[383]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"116"},"location":"/w:document/w:body/w:p[383]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"117"},"location":"/w:document/w:body/w:p[383]/w:bookmarkEnd[3]"}]]
+3.4.2生产执行数字化
+
+[P493 section=4 loc=390 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"118","w:name":"_Toc12367"},"location":"/w:document/w:body/w:p[384]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"119","w:name":"_Toc12082"},"location":"/w:document/w:body/w:p[384]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"120","w:name":"_Toc26577"},"location":"/w:document/w:body/w:p[384]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"118"},"location":"/w:document/w:body/w:p[384]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"119"},"location":"/w:document/w:body/w:p[384]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"120"},"location":"/w:document/w:body/w:p[384]/w:bookmarkEnd[3]"}]]
+3.4.2.1计划排程（本次改造-计划排程）
+
+[P494 section=4 loc=391 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P495 section=4 loc=392 style="11" indent={"firstLine":"640"}]
+依托系统计划管理模块，企业大幅提升生产计划精准度与调度能力。计划排程生产工单，工单用料，工序任务单，生产领料单，生产退料单满足所有排产需要。详细记录所需的订单信息，产品信息和工艺进程，现场生产严格依照已定排程执行工单作业，有效规避资源闲置浪费与库存积压问题，实现生产计划与车间执行的高效联动、协同统一。
+
+[P496 section=4 loc=393 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P497 section=4 loc=394 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"121","w:name":"_Toc22648"},"location":"/w:document/w:body/w:p[388]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"122","w:name":"_Toc27133"},"location":"/w:document/w:body/w:p[388]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"123","w:name":"_Toc17042"},"location":"/w:document/w:body/w:p[388]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"121"},"location":"/w:document/w:body/w:p[388]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"122"},"location":"/w:document/w:body/w:p[388]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"123"},"location":"/w:document/w:body/w:p[388]/w:bookmarkEnd[3]"}]]
+3.4.2.2生产管控*（本次改造-生产管控）
+
+[P498 section=4 loc=395 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P499 section=4 loc=396 style="11" indent={"firstLine":"640"}]
+企业依托信息化管理平台，实现生产工单进度、产量、物料等数据的标准化录入与实时动态追踪。车间生产全程严格遵循前期既定工艺标准执行作业，保障生产操作统一规范。操作人员完成工序报工后，系统自动记录时间和生产进度，实现生产与其他核心模块的无缝衔接。有效降低产品不良率、返工损耗及整体生产成本，全面提升生产管控效益。
+
+[P500 section=4 loc=397 align="left" spacing=@v12]
+<empty/>
+
+[P501 section=4 loc=398 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"124","w:name":"_Toc15678"},"location":"/w:document/w:body/w:p[392]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"125","w:name":"_Toc21534"},"location":"/w:document/w:body/w:p[392]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"126","w:name":"_Toc30866"},"location":"/w:document/w:body/w:p[392]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"124"},"location":"/w:document/w:body/w:p[392]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"125"},"location":"/w:document/w:body/w:p[392]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"126"},"location":"/w:document/w:body/w:p[392]/w:bookmarkEnd[3]"}]]
+3.4.2.3质量管理*（本次改造-质量管理）
+
+[P502 section=4 loc=399 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P503 section=4 loc=400 style="11" indent={"firstLine":"640"}]
+企业依托信息化平台搭建全流程质量管理体系，统一规范并落地执行各项检验标准与作业流程。系统根据产线质量监管记录质量情况，在生产完成后统计质量情况，确定返修或报废等。
+
+[P504 section=4 loc=401 style="11" indent={"firstLine":"640"}]
+实现关键环节质量全覆盖管控。系统可深度追溯质量问题根源，从源头优化改善、降低质量损耗成本，保障产品品质持续满足并超越客户要求，进一步增强企业市场核心竞争力。
+
+[P505 section=4 loc=402 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P506 section=4 loc=403 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"127","w:name":"_Toc10635"},"location":"/w:document/w:body/w:p[397]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"128","w:name":"_Toc16260"},"location":"/w:document/w:body/w:p[397]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"129","w:name":"_Toc25377"},"location":"/w:document/w:body/w:p[397]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"127"},"location":"/w:document/w:body/w:p[397]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"128"},"location":"/w:document/w:body/w:p[397]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"129"},"location":"/w:document/w:body/w:p[397]/w:bookmarkEnd[3]"}]]
+3.4.2.4设备管理*（本次改造-设备管理）
+
+[P507 section=4 loc=404 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P508 section=4 loc=405 style="11" indent={"firstLine":"640"}]
+企业通过数字化管控手段，监控设备维保状态，点检情况，保养任务，实现全流程透明化管理，保障数据精准有效，为管理决策和设备维护提供可靠依据，大幅提升设备维护管理效能。同时，现场看板直观展示各项设备维护指标，方便管理人员随时掌握设备情况，实现数据实时共享，助力快速研判形势、高效下达决策。
+
+[P509 section=4 loc=406 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P510 section=4 loc=407 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"130","w:name":"_Toc28610"},"location":"/w:document/w:body/w:p[401]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"131","w:name":"_Toc17658"},"location":"/w:document/w:body/w:p[401]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"132","w:name":"_Toc31892"},"location":"/w:document/w:body/w:p[401]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"130"},"location":"/w:document/w:body/w:p[401]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"131"},"location":"/w:document/w:body/w:p[401]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"132"},"location":"/w:document/w:body/w:p[401]/w:bookmarkEnd[3]"}]]
+3.4.2.5安全生产*
+
+[P511 section=4 loc=408 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P512 section=4 loc=409 align="left" indent=@v11 spacing=@v12]
+无
+
+[P513 section=4 loc=410 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P514 section=4 loc=411 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"133","w:name":"_Toc20489"},"location":"/w:document/w:body/w:p[405]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"134","w:name":"_Toc17469"},"location":"/w:document/w:body/w:p[405]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"135","w:name":"_Toc19858"},"location":"/w:document/w:body/w:p[405]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"133"},"location":"/w:document/w:body/w:p[405]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"134"},"location":"/w:document/w:body/w:p[405]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"135"},"location":"/w:document/w:body/w:p[405]/w:bookmarkEnd[3]"}]]
+3.4.2.6能耗管理*
+
+[P515 section=4 loc=412 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P516 section=4 loc=413 align="left" indent=@v11 spacing=@v12]
+无
+
+[P517 section=4 loc=414 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P518 section=4 loc=415 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"136","w:name":"_Toc15078"},"location":"/w:document/w:body/w:p[409]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"137","w:name":"_Toc12629"},"location":"/w:document/w:body/w:p[409]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"138","w:name":"_Toc22945"},"location":"/w:document/w:body/w:p[409]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"136"},"location":"/w:document/w:body/w:p[409]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"137"},"location":"/w:document/w:body/w:p[409]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"138"},"location":"/w:document/w:body/w:p[409]/w:bookmarkEnd[3]"}]]
+3.4.3供应链数字化
+
+[P519 section=4 loc=416 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"139","w:name":"_Toc1344"},"location":"/w:document/w:body/w:p[410]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"140","w:name":"_Toc13720"},"location":"/w:document/w:body/w:p[410]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"141","w:name":"_Toc32296"},"location":"/w:document/w:body/w:p[410]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"139"},"location":"/w:document/w:body/w:p[410]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"140"},"location":"/w:document/w:body/w:p[410]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"141"},"location":"/w:document/w:body/w:p[410]/w:bookmarkEnd[3]"}]]
+3.4.3.1采购管理*（本次改造-采购管理）
+
+[P520 section=4 loc=417 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P521 section=4 loc=418 align="left" indent=@v11 spacing=@v12]
+介绍达到相应等级的情况。
+
+[P522 section=4 loc=419 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P523 section=4 loc=420 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"142","w:name":"_Toc24990"},"location":"/w:document/w:body/w:p[414]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"143","w:name":"_Toc19995"},"location":"/w:document/w:body/w:p[414]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"144","w:name":"_Toc4642"},"location":"/w:document/w:body/w:p[414]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"142"},"location":"/w:document/w:body/w:p[414]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"143"},"location":"/w:document/w:body/w:p[414]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"144"},"location":"/w:document/w:body/w:p[414]/w:bookmarkEnd[3]"}]]
+3.4.3.2仓储物流*（本次改造-仓储物流）
+
+[P524 section=4 loc=421 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P525 section=4 loc=422 style="11" indent={"firstLine":"640"}]
+全面适配物料入库、物料出库、库存调拨及盘点等各类仓储业务场景，保障仓储作业精准高效运转。同时建立精细化库存台账，建立仓库管理规范，对高价值物资实行明细化登记管控，实现库存账实一致、全程可视可追溯，为营销经营筑牢后勤保障。此外系统可联动生产入库流程、备料出库、销售出库等业务，达成各业务环节的数据协同流转。
+
+[P526 section=4 loc=423 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P527 section=4 loc=424 style="4" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"145","w:name":"_Toc7374"},"location":"/w:document/w:body/w:p[418]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"146","w:name":"_Toc8904"},"location":"/w:document/w:body/w:p[418]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"147","w:name":"_Toc16748"},"location":"/w:document/w:body/w:p[418]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"145"},"location":"/w:document/w:body/w:p[418]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"146"},"location":"/w:document/w:body/w:p[418]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"147"},"location":"/w:document/w:body/w:p[418]/w:bookmarkEnd[3]"}]]
+3.4.4管理决策数字化
+
+[P528 section=4 loc=425 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"148","w:name":"_Toc25132"},"location":"/w:document/w:body/w:p[419]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"149","w:name":"_Toc25120"},"location":"/w:document/w:body/w:p[419]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"150","w:name":"_Toc12386"},"location":"/w:document/w:body/w:p[419]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"148"},"location":"/w:document/w:body/w:p[419]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"149"},"location":"/w:document/w:body/w:p[419]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"150"},"location":"/w:document/w:body/w:p[419]/w:bookmarkEnd[3]"}]]
+3.4.4.1财务管理*
+
+[P529 section=4 loc=426 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P530 section=4 loc=427 align="left" indent=@v11 spacing=@v12]
+无
+
+[P531 section=4 loc=428 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P532 section=4 loc=429 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"151","w:name":"_Toc8903"},"location":"/w:document/w:body/w:p[423]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"152","w:name":"_Toc23914"},"location":"/w:document/w:body/w:p[423]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"153","w:name":"_Toc2863"},"location":"/w:document/w:body/w:p[423]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"151"},"location":"/w:document/w:body/w:p[423]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"152"},"location":"/w:document/w:body/w:p[423]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"153"},"location":"/w:document/w:body/w:p[423]/w:bookmarkEnd[3]"}]]
+3.4.4.2人力资源
+
+[P533 section=4 loc=430 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P534 section=4 loc=431 align="left" indent=@v11 spacing=@v12]
+无
+
+[P535 section=4 loc=432 align="left" indent=@v11 spacing=@v12]
+<empty/>
+
+[P536 section=4 loc=433 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"154","w:name":"_Toc15665"},"location":"/w:document/w:body/w:p[427]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"155","w:name":"_Toc11344"},"location":"/w:document/w:body/w:p[427]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"156","w:name":"_Toc14711"},"location":"/w:document/w:body/w:p[427]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"154"},"location":"/w:document/w:body/w:p[427]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"155"},"location":"/w:document/w:body/w:p[427]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"156"},"location":"/w:document/w:body/w:p[427]/w:bookmarkEnd[3]"}]]
+3.4.4.3协同办公
+
+[P537 section=4 loc=434 align="left" indent=@v11 spacing=@v12]
+等级：无等级
+
+[P538 section=4 loc=435 align="left" indent=@v11 spacing=@v12]
+无
+
+[P539 section=4 loc=436 style="a0"]
+<empty/>
+
+[P540 section=4 loc=437 style="5" special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"157","w:name":"_Toc27795"},"location":"/w:document/w:body/w:p[431]/w:bookmarkStart[1]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"158","w:name":"_Toc20949"},"location":"/w:document/w:body/w:p[431]/w:bookmarkStart[2]"},{"tag":"w:bookmarkStart","attrs":{"w:id":"159","w:name":"_Toc14415"},"location":"/w:document/w:body/w:p[431]/w:bookmarkStart[3]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"157"},"location":"/w:document/w:body/w:p[431]/w:bookmarkEnd[1]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"158"},"location":"/w:document/w:body/w:p[431]/w:bookmarkEnd[2]"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"159"},"location":"/w:document/w:body/w:p[431]/w:bookmarkEnd[3]"}]]
+3.4.4.4决策支持（本次改造-决策支持）
+
+[P541 section=4 loc=438 align="left" indent=@v11 spacing=@v12]
+等级：二级
+
+[P542 section=4 loc=439 style="11" indent={"firstLine":"640"}]
+借助生产管理系统平台，提供动态图表等多样化展现形式，将复杂业务数据转化为直观易懂的可视化信息，辅助管理层快速把握业务运行态势、高效制定战略决策。
+
+[P543 section=4 loc=440]
+<empty/>

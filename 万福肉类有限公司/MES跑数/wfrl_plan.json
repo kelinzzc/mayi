@@ -1,0 +1,2461 @@
+{
+  "meta": {
+    "tenant": "wfrl",
+    "factoryCode": "002",
+    "base": "http://mom.qzsmart.net",
+    "generatedAt": "2026-12-08T07:26:20.796Z",
+    "note": "新单仅跑本计划；老影子单 XS260923001 保持原样不动。发货量必须等于下单量。"
+  },
+  "workdays": [
+    "2026-09-27",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-08",
+    "2026-10-11",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-18",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-25",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "plan": [
+    {
+      "day": "2026-09-27",
+      "idx": 0,
+      "customer": {
+        "code": "013",
+        "name": "北京超市发连锁股份有限公司"
+      },
+      "supplier": {
+        "code": "012",
+        "name": "河北森苑牧业有限责任公司"
+      },
+      "lines": [
+        {
+          "materialCode": "030",
+          "materialName": "霖肉",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "021",
+          "materialName": "A外脊",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "038",
+          "materialName": "牛腩",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-09-28",
+      "idx": 1,
+      "customer": {
+        "code": "024",
+        "name": "廊坊市明珠商业企业集团有限公司"
+      },
+      "supplier": {
+        "code": "022",
+        "name": "郭海峰（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "024",
+          "materialName": "A里脊",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "023",
+          "materialName": "S里脊",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "029",
+          "materialName": "米龙",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-09-29",
+      "idx": 2,
+      "customer": {
+        "code": "023",
+        "name": "北京金丰餐饮有限公司"
+      },
+      "supplier": {
+        "code": "021",
+        "name": "马文忠（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "031",
+          "materialName": "大黄瓜条",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "032",
+          "materialName": "小黄瓜条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "027",
+          "materialName": "三号肥牛",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 150,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-09-30",
+      "idx": 3,
+      "customer": {
+        "code": "022",
+        "name": "北京健力源餐饮管理有限公司"
+      },
+      "supplier": {
+        "code": "020",
+        "name": "孙建军（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "026",
+          "materialName": "二号肥牛",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "025",
+          "materialName": "一号肥牛",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "018",
+          "materialName": "A眼肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-08",
+      "idx": 4,
+      "customer": {
+        "code": "021",
+        "name": "北京华天饮食控股集团有限公司"
+      },
+      "supplier": {
+        "code": "019",
+        "name": "杨国栋（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "019",
+          "materialName": "B眼肉",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 176,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "016",
+          "materialName": "A上脑",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 166,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "017",
+          "materialName": "B上脑",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-11",
+      "idx": 5,
+      "customer": {
+        "code": "020",
+        "name": "北京月盛斋清真食品有限公司"
+      },
+      "supplier": {
+        "code": "018",
+        "name": "陈立军（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "015",
+          "materialName": "辣椒条",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 181,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "014",
+          "materialName": "板腱",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "054",
+          "materialName": "腰子",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-12",
+      "idx": 6,
+      "customer": {
+        "code": "019",
+        "name": "北京新发地农产品批发市场"
+      },
+      "supplier": {
+        "code": "017",
+        "name": "赵春生（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "079",
+          "materialName": "吊龙",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "071",
+          "materialName": "牛腩块",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "062",
+          "materialName": "牛肋条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-13",
+      "idx": 7,
+      "customer": {
+        "code": "018",
+        "name": "天津食品集团有限公司"
+      },
+      "supplier": {
+        "code": "016",
+        "name": "刘永刚（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "070",
+          "materialName": "牛前",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "063",
+          "materialName": "鲜后部肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "061",
+          "materialName": "A腹肉",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 150,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-14",
+      "idx": 8,
+      "customer": {
+        "code": "017",
+        "name": "河北福成五丰食品股份有限公司"
+      },
+      "supplier": {
+        "code": "015",
+        "name": "王志强（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "034",
+          "materialName": "A带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "035",
+          "materialName": "B带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "057",
+          "materialName": "腱子",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-15",
+      "idx": 9,
+      "customer": {
+        "code": "016",
+        "name": "北京顺鑫农业股份有限公司鹏程食品分公司"
+      },
+      "supplier": {
+        "code": "014",
+        "name": "李海涛（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "053",
+          "materialName": "三角肉",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 175,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "052",
+          "materialName": "臀尾",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 165,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "050",
+          "materialName": "罗肌肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-18",
+      "idx": 10,
+      "customer": {
+        "code": "015",
+        "name": "北京二商肉类食品集团有限公司"
+      },
+      "supplier": {
+        "code": "013",
+        "name": "张建国（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "046",
+          "materialName": "牛肉块",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "047",
+          "materialName": "腹肉条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "033",
+          "materialName": "金钱展",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-19",
+      "idx": 11,
+      "customer": {
+        "code": "014",
+        "name": "盒马鲜生（北京）"
+      },
+      "supplier": {
+        "code": "001",
+        "name": "承德犇牛畜禽养殖有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "036",
+          "materialName": "牛宝",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "030",
+          "materialName": "霖肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "043",
+          "materialName": "西冷筋",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-20",
+      "idx": 12,
+      "customer": {
+        "code": "012",
+        "name": "华润万家超市（北京）"
+      },
+      "supplier": {
+        "code": "011",
+        "name": "河北唯尊养殖有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "038",
+          "materialName": "牛腩",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "024",
+          "materialName": "A里脊",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "023",
+          "materialName": "S里脊",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 151,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-21",
+      "idx": 13,
+      "customer": {
+        "code": "011",
+        "name": "永辉超市股份有限公司"
+      },
+      "supplier": {
+        "code": "010",
+        "name": "曲阳铭豪生态养殖园区有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "029",
+          "materialName": "米龙",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "031",
+          "materialName": "大黄瓜条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "032",
+          "materialName": "小黄瓜条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-22",
+      "idx": 14,
+      "customer": {
+        "code": "010",
+        "name": "北京京客隆商业集团股份有限公司"
+      },
+      "supplier": {
+        "code": "009",
+        "name": "内蒙古额尔敦羊业股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "027",
+          "materialName": "三号肥牛",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 176,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "026",
+          "materialName": "二号肥牛",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 166,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "025",
+          "materialName": "一号肥牛",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-25",
+      "idx": 15,
+      "customer": {
+        "code": "009",
+        "name": "物美科技集团有限公司"
+      },
+      "supplier": {
+        "code": "008",
+        "name": "内蒙古皓腾牧业科技股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "018",
+          "materialName": "A眼肉",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "019",
+          "materialName": "B眼肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "016",
+          "materialName": "A上脑",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-26",
+      "idx": 16,
+      "customer": {
+        "code": "008",
+        "name": "德庄火锅（北京）"
+      },
+      "supplier": {
+        "code": "007",
+        "name": "锡林郭勒盟羊羊牧业股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "017",
+          "materialName": "B上脑",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "015",
+          "materialName": "辣椒条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "014",
+          "materialName": "板腱",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-27",
+      "idx": 17,
+      "customer": {
+        "code": "007",
+        "name": "捞王锅物料理（北京）"
+      },
+      "supplier": {
+        "code": "006",
+        "name": "内蒙古科尔沁牛业股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "065",
+          "materialName": "眼肉芯",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "079",
+          "materialName": "吊龙",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "040",
+          "materialName": "碎肉",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 150,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-28",
+      "idx": 18,
+      "customer": {
+        "code": "006",
+        "name": "大龙燚火锅（北京）"
+      },
+      "supplier": {
+        "code": "005",
+        "name": "河北波波牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "062",
+          "materialName": "牛肋条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "070",
+          "materialName": "牛前",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "063",
+          "materialName": "鲜后部肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-10-29",
+      "idx": 19,
+      "customer": {
+        "code": "005",
+        "name": "巴奴毛肚火锅（北京）"
+      },
+      "supplier": {
+        "code": "004",
+        "name": "保定市金谷牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "061",
+          "materialName": "A腹肉",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 175,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "034",
+          "materialName": "A带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 165,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "035",
+          "materialName": "B带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-01",
+      "idx": 20,
+      "customer": {
+        "code": "004",
+        "name": "小肥羊（北京）"
+      },
+      "supplier": {
+        "code": "003",
+        "name": "唐山市丰南区广兴牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "057",
+          "materialName": "腱子",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "053",
+          "materialName": "三角肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "052",
+          "materialName": "臀尾",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-02",
+      "idx": 21,
+      "customer": {
+        "code": "001",
+        "name": "海底捞火锅（北京）"
+      },
+      "supplier": {
+        "code": "002",
+        "name": "玉田县国牛牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "050",
+          "materialName": "罗肌肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "046",
+          "materialName": "牛肉块",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "047",
+          "materialName": "腹肉条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-03",
+      "idx": 22,
+      "customer": {
+        "code": "003",
+        "name": "北京东来顺集团有限责任公司"
+      },
+      "supplier": {
+        "code": "012",
+        "name": "河北森苑牧业有限责任公司"
+      },
+      "lines": [
+        {
+          "materialCode": "033",
+          "materialName": "金钱展",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 181,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "036",
+          "materialName": "牛宝",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "030",
+          "materialName": "霖肉",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 151,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-04",
+      "idx": 23,
+      "customer": {
+        "code": "002",
+        "name": "呷哺呷哺餐饮管理（天津）有限公司"
+      },
+      "supplier": {
+        "code": "022",
+        "name": "郭海峰（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "021",
+          "materialName": "A外脊",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "038",
+          "materialName": "牛腩",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "059",
+          "materialName": "F外脊",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-05",
+      "idx": 24,
+      "customer": {
+        "code": "013",
+        "name": "北京超市发连锁股份有限公司"
+      },
+      "supplier": {
+        "code": "021",
+        "name": "马文忠（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "023",
+          "materialName": "S里脊",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 175,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "029",
+          "materialName": "米龙",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 165,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "031",
+          "materialName": "大黄瓜条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-08",
+      "idx": 25,
+      "customer": {
+        "code": "024",
+        "name": "廊坊市明珠商业企业集团有限公司"
+      },
+      "supplier": {
+        "code": "020",
+        "name": "孙建军（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "032",
+          "materialName": "小黄瓜条",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "027",
+          "materialName": "三号肥牛",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "026",
+          "materialName": "二号肥牛",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-09",
+      "idx": 26,
+      "customer": {
+        "code": "023",
+        "name": "北京金丰餐饮有限公司"
+      },
+      "supplier": {
+        "code": "019",
+        "name": "杨国栋（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "025",
+          "materialName": "一号肥牛",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "018",
+          "materialName": "A眼肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "019",
+          "materialName": "B眼肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-10",
+      "idx": 27,
+      "customer": {
+        "code": "022",
+        "name": "北京健力源餐饮管理有限公司"
+      },
+      "supplier": {
+        "code": "018",
+        "name": "陈立军（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "016",
+          "materialName": "A上脑",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "017",
+          "materialName": "B上脑",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "015",
+          "materialName": "辣椒条",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 150,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-11",
+      "idx": 28,
+      "customer": {
+        "code": "021",
+        "name": "北京华天饮食控股集团有限公司"
+      },
+      "supplier": {
+        "code": "017",
+        "name": "赵春生（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "014",
+          "materialName": "板腱",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "065",
+          "materialName": "眼肉芯",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "079",
+          "materialName": "吊龙",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-12",
+      "idx": 29,
+      "customer": {
+        "code": "020",
+        "name": "北京月盛斋清真食品有限公司"
+      },
+      "supplier": {
+        "code": "016",
+        "name": "刘永刚（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "071",
+          "materialName": "牛腩块",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 176,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "062",
+          "materialName": "牛肋条",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 166,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "067",
+          "materialName": "胸口油",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-15",
+      "idx": 30,
+      "customer": {
+        "code": "019",
+        "name": "北京新发地农产品批发市场"
+      },
+      "supplier": {
+        "code": "015",
+        "name": "王志强（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "063",
+          "materialName": "鲜后部肉",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 181,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "061",
+          "materialName": "A腹肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "034",
+          "materialName": "A带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-16",
+      "idx": 31,
+      "customer": {
+        "code": "018",
+        "name": "天津食品集团有限公司"
+      },
+      "supplier": {
+        "code": "014",
+        "name": "李海涛（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "035",
+          "materialName": "B带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "057",
+          "materialName": "腱子",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "053",
+          "materialName": "三角肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-17",
+      "idx": 32,
+      "customer": {
+        "code": "017",
+        "name": "河北福成五丰食品股份有限公司"
+      },
+      "supplier": {
+        "code": "013",
+        "name": "张建国（肉牛养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "052",
+          "materialName": "臀尾",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "050",
+          "materialName": "罗肌肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "046",
+          "materialName": "牛肉块",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 150,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-18",
+      "idx": 33,
+      "customer": {
+        "code": "016",
+        "name": "北京顺鑫农业股份有限公司鹏程食品分公司"
+      },
+      "supplier": {
+        "code": "001",
+        "name": "承德犇牛畜禽养殖有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "047",
+          "materialName": "腹肉条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "033",
+          "materialName": "金钱展",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "036",
+          "materialName": "牛宝",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-19",
+      "idx": 34,
+      "customer": {
+        "code": "015",
+        "name": "北京二商肉类食品集团有限公司"
+      },
+      "supplier": {
+        "code": "011",
+        "name": "河北唯尊养殖有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "030",
+          "materialName": "霖肉",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 175,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "021",
+          "materialName": "A外脊",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 165,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "038",
+          "materialName": "牛腩",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-22",
+      "idx": 35,
+      "customer": {
+        "code": "014",
+        "name": "盒马鲜生（北京）"
+      },
+      "supplier": {
+        "code": "010",
+        "name": "曲阳铭豪生态养殖园区有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "024",
+          "materialName": "A里脊",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "023",
+          "materialName": "S里脊",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "072",
+          "materialName": "带骨外脊",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-23",
+      "idx": 36,
+      "customer": {
+        "code": "012",
+        "name": "华润万家超市（北京）"
+      },
+      "supplier": {
+        "code": "009",
+        "name": "内蒙古额尔敦羊业股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "031",
+          "materialName": "大黄瓜条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "032",
+          "materialName": "小黄瓜条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "027",
+          "materialName": "三号肥牛",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-24",
+      "idx": 37,
+      "customer": {
+        "code": "011",
+        "name": "永辉超市股份有限公司"
+      },
+      "supplier": {
+        "code": "008",
+        "name": "内蒙古皓腾牧业科技股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "026",
+          "materialName": "二号肥牛",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "025",
+          "materialName": "一号肥牛",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "018",
+          "materialName": "A眼肉",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 151,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-25",
+      "idx": 38,
+      "customer": {
+        "code": "010",
+        "name": "北京京客隆商业集团股份有限公司"
+      },
+      "supplier": {
+        "code": "007",
+        "name": "锡林郭勒盟羊羊牧业股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "019",
+          "materialName": "B眼肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "016",
+          "materialName": "A上脑",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "017",
+          "materialName": "B上脑",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-26",
+      "idx": 39,
+      "customer": {
+        "code": "009",
+        "name": "物美科技集团有限公司"
+      },
+      "supplier": {
+        "code": "006",
+        "name": "内蒙古科尔沁牛业股份有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "015",
+          "materialName": "辣椒条",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 176,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "014",
+          "materialName": "板腱",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 166,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "065",
+          "materialName": "眼肉芯",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-29",
+      "idx": 40,
+      "customer": {
+        "code": "008",
+        "name": "德庄火锅（北京）"
+      },
+      "supplier": {
+        "code": "005",
+        "name": "河北波波牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "079",
+          "materialName": "吊龙",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 181,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "071",
+          "materialName": "牛腩块",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "062",
+          "materialName": "牛肋条",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-11-30",
+      "idx": 41,
+      "customer": {
+        "code": "007",
+        "name": "捞王锅物料理（北京）"
+      },
+      "supplier": {
+        "code": "004",
+        "name": "保定市金谷牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "070",
+          "materialName": "牛前",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "063",
+          "materialName": "鲜后部肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "056",
+          "materialName": "牛尾",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-12-01",
+      "idx": 42,
+      "customer": {
+        "code": "006",
+        "name": "大龙燚火锅（北京）"
+      },
+      "supplier": {
+        "code": "003",
+        "name": "唐山市丰南区广兴牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "034",
+          "materialName": "A带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "035",
+          "materialName": "B带骨腹肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "057",
+          "materialName": "腱子",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 150,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-12-02",
+      "idx": 43,
+      "customer": {
+        "code": "005",
+        "name": "巴奴毛肚火锅（北京）"
+      },
+      "supplier": {
+        "code": "002",
+        "name": "玉田县国牛牧业有限公司"
+      },
+      "lines": [
+        {
+          "materialCode": "053",
+          "materialName": "三角肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "052",
+          "materialName": "臀尾",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "050",
+          "materialName": "罗肌肉",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 170,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-12-03",
+      "idx": 44,
+      "customer": {
+        "code": "004",
+        "name": "小肥羊（北京）"
+      },
+      "supplier": {
+        "code": "012",
+        "name": "河北森苑牧业有限责任公司"
+      },
+      "lines": [
+        {
+          "materialCode": "046",
+          "materialName": "牛肉块",
+          "unitCode": "003",
+          "salesQty": 175,
+          "planQty": 175,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "047",
+          "materialName": "腹肉条",
+          "unitCode": "003",
+          "salesQty": 165,
+          "planQty": 165,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "033",
+          "materialName": "金钱展",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-12-06",
+      "idx": 45,
+      "customer": {
+        "code": "001",
+        "name": "海底捞火锅（北京）"
+      },
+      "supplier": {
+        "code": "022",
+        "name": "郭海峰（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "036",
+          "materialName": "牛宝",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 180,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "030",
+          "materialName": "霖肉",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 160,
+          "scrapQty": 0,
+          "scrapReason": ""
+        },
+        {
+          "materialCode": "021",
+          "materialName": "A外脊",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-12-07",
+      "idx": 46,
+      "customer": {
+        "code": "003",
+        "name": "北京东来顺集团有限责任公司"
+      },
+      "supplier": {
+        "code": "021",
+        "name": "马文忠（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "038",
+          "materialName": "牛腩",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "024",
+          "materialName": "A里脊",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "023",
+          "materialName": "S里脊",
+          "unitCode": "003",
+          "salesQty": 160,
+          "planQty": 161,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    },
+    {
+      "day": "2026-12-08",
+      "idx": 47,
+      "customer": {
+        "code": "002",
+        "name": "呷哺呷哺餐饮管理（天津）有限公司"
+      },
+      "supplier": {
+        "code": "020",
+        "name": "孙建军（肉羊养殖户）"
+      },
+      "lines": [
+        {
+          "materialCode": "029",
+          "materialName": "米龙",
+          "unitCode": "003",
+          "salesQty": 180,
+          "planQty": 181,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "031",
+          "materialName": "大黄瓜条",
+          "unitCode": "003",
+          "salesQty": 170,
+          "planQty": 171,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        },
+        {
+          "materialCode": "045",
+          "materialName": "牛腩皮",
+          "unitCode": "003",
+          "salesQty": 150,
+          "planQty": 151,
+          "scrapQty": 1,
+          "scrapReason": "切削问题"
+        }
+      ],
+      "totalSalesQty": 500,
+      "cattleHead": 2,
+      "pack": {
+        "004": 100,
+        "008": 25,
+        "001": 5
+      }
+    }
+  ],
+  "aux": {
+    "transfer": [
+      {
+        "date": "2026-09-30",
+        "type": "month_end"
+      },
+      {
+        "date": "2026-10-29",
+        "type": "month_end"
+      },
+      {
+        "date": "2026-11-30",
+        "type": "month_end"
+      }
+    ],
+    "stocktake": [
+      {
+        "date": "2026-09-30",
+        "warehouseCode": "003"
+      },
+      {
+        "date": "2026-10-29",
+        "warehouseCode": "004"
+      },
+      {
+        "date": "2026-11-30",
+        "warehouseCode": "003"
+      }
+    ],
+    "exception": [
+      {
+        "date": "2026-09-28",
+        "seq": 1
+      },
+      {
+        "date": "2026-10-08",
+        "seq": 2
+      },
+      {
+        "date": "2026-10-13",
+        "seq": 3
+      },
+      {
+        "date": "2026-10-18",
+        "seq": 4
+      },
+      {
+        "date": "2026-10-21",
+        "seq": 5
+      },
+      {
+        "date": "2026-10-26",
+        "seq": 6
+      },
+      {
+        "date": "2026-10-29",
+        "seq": 7
+      },
+      {
+        "date": "2026-11-03",
+        "seq": 8
+      },
+      {
+        "date": "2026-11-08",
+        "seq": 9
+      },
+      {
+        "date": "2026-11-11",
+        "seq": 10
+      },
+      {
+        "date": "2026-11-16",
+        "seq": 11
+      },
+      {
+        "date": "2026-11-19",
+        "seq": 12
+      },
+      {
+        "date": "2026-11-24",
+        "seq": 13
+      },
+      {
+        "date": "2026-11-29",
+        "seq": 14
+      },
+      {
+        "date": "2026-12-02",
+        "seq": 15
+      },
+      {
+        "date": "2026-12-07",
+        "seq": 16
+      }
+    ]
+  }
+}
